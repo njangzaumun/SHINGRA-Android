@@ -1,24 +1,52 @@
 # SHINGRA for Android
 
-**[Android APK ဒေါင်းလုဒ်လုပ်ရန် · Download 1.1 APK (pre-release)](https://github.com/njangzaumun/SHINGRA-Android/releases/download/v1.1/SHINGRA-Android.apk)**
+[**SHINGRA ကို ဖွင့်ရန် · Open SHINGRA**](https://sr.dailyfreevpn.com/)　·　[About SHINGRA](https://sr.dailyfreevpn.com/about-101shingra)　·　[Terms & privacy](https://sr.dailyfreevpn.com/rules)　·　[Rights & reporting](https://sr.dailyfreevpn.com/rights)
 
-Android 8 နှင့်အထက်အတွက် စမ်းသပ်ဗားရှင်းပါ။ အင်တာနက်လိုပါတယ်။ 1.0 သုံးနေသူတွေ APK ကိုဖွင့်ပြီး **Update** နှိပ်ပါ။ အသစ်တင်ရင် **Install** နှိပ်ပါ။
+SHINGRA မှာ မိတ်ဆွေတွေရဲ့ ပို့စ်တွေဖတ်နိုင်တယ်၊ ဓာတ်ပုံနဲ့ ဗီဒီယိုမျှဝေနိုင်တယ်၊ စာပို့ပြီး အသံနဲ့ ဗီဒီယိုဖုန်း ခေါ်နိုင်ပါတယ်။ ကိုယ့်ရဲ့ Profile ကို ပြင်ဆင်ပြီး Groups နဲ့ Pages တွေကနေ ကိုယ်စိတ်ဝင်စားတဲ့ အသိုင်းအဝိုင်းတွေနဲ့ ဆက်သွယ်နိုင်ပါတယ်။
 
-**စမ်းသပ်ချက်** · Android 15 စမ်းသပ်စက်မှာ 1.0 ကနေ 1.1 ကို Update လုပ်နိုင်ပါတယ်။ စမ်းသပ်ဒေတာနဲ့ စာဝင်၊ ဖုန်းဝင် အသိပေးချက်တွေ ပေါ်ပါတယ်။ ဒီစက်မှာ WebView က Login မပေါ်ခင် ရပ်သွားပါတယ်။ ဖုန်းအစစ်မှာ အကောင့်ဝင်တာနဲ့ ဖုန်းခေါ်သံကို အတည်မပြုနိုင်သေးပါ။ ဖွင့်မရရင် Android System WebView ကို အပ်ဒိတ်လုပ်ပါ။ **Open in browser** ကနေ [SHINGRA](https://sr.dailyfreevpn.com/) ကိုလည်း သုံးနိုင်ပါတယ်။ Android အသိပေးချက်အတွက် App ထဲမှာ အကောင့်ဝင်ထားဖို့ လိုပါတယ်။
+SHINGRA brings posts, short videos, stories, messages and calls together. Use your SHINGRA account to follow friends, join groups and manage pages. Internet access is required.
 
-### စာဝင်သံနဲ့ ဖုန်းဝင်သံ ဖွင့်နည်း
+## Android မှာ စတင်သုံးနည်း
 
-1. အကောင့်ဝင်ပြီး **Turn on** ကိုနှိပ်ပါ။ ဖုန်းက ခွင့်တောင်းရင် **Allow** နှိပ်ပါ။ နောက်မှဖွင့်ချင်ရင် SHINGRA အိုင်ကွန်ကို ဖိထားပြီး **Alerts** ရွေးပါ။
-2. အပေါ်ဘားက SHINGRA အသိပေးချက်ကို နှိပ်ပြီး **Test in 15s** ရွေးပါ။ ဖုန်းကို လော့ခ်ချပြီး အသံစမ်းနိုင်ပါတယ်။ ဘယ်သူ့ဆီမှ ဖုန်းမခေါ်ပါ။
-3. နောက်ကွယ်မှာ အသိပေးချက်ဖွင့်ထားရင် ဒေတာနဲ့ ဘက်ထရီ ပိုသုံးနိုင်ပါတယ်။ **Stop alerts** နဲ့ ပိတ်နိုင်ပါတယ်။ ဖုန်းစနစ်က App ကို ရပ်ထားရင် ပြန်ဖွင့်ပေးပါ။
+**App not verified** လို့ပြရင် APK တင်တာကို ရပ်ထားပါ။ ဖုန်းရဲ့ လုံခြုံရေးစနစ်တွေကို ဖွင့်ထားပါ။ လက်ရှိမှာ အောက်ပါနည်းနဲ့ သုံးနိုင်ပါတယ်။
 
-### What’s new
+1. Android ဖုန်းမှာ Chrome နဲ့ [sr.dailyfreevpn.com](https://sr.dailyfreevpn.com/) ကို ဖွင့်ပါ။
+2. **⋮ → Add to Home screen** ကိုနှိပ်ပြီး **Install** သို့မဟုတ် **Create shortcut** ပေါ်ရင် ရွေးပါ။ မတွေ့ရင် Chrome ထဲမှာပဲ ဆက်သုံးနိုင်ပါတယ်။
+3. SHINGRA အိုင်ကွန်ကနေ ဖွင့်ပြီး အကောင့်ဝင်ပါ။ ဒီနည်းက ဝက်ဘ်ဗားရှင်းကို သုံးတာဖြစ်ပြီး Android APK ရဲ့ နောက်ခံအသိပေးချက်တွေ မပါပါဘူး။
 
-- Optional Android alerts for new messages and incoming one-to-one voice and video calls. The ongoing notification lets you test or stop alerts.
-- Improved loading and WebView recovery. Keep Android System WebView updated. If needed, choose **Open in browser**.
+**If Android blocks installation**, leave device protections enabled and [use the website](https://sr.dailyfreevpn.com/). You can add it to the home screen from Chrome. Android developer verification is incomplete. GitHub hosting and a valid APK signature do not establish a verified developer identity.
 
-Alerts need a working internet connection and use battery and data. Delivery can stop if Android restricts or closes the app. Reopen SHINGRA after a force stop. Sound depends on notification settings, ringtone volume and Do Not Disturb.
+## Android versions
 
-**Test coverage** · The signed 1.0 to 1.1 upgrade succeeded on an Android 15 emulator. A separate test build posted Android message and call notifications from simulated events. On this emulator, WebView 124 crashed before sign-in and the server hostname did not resolve. Sign-in, live calls and ringtone playback on a physical Android phone remain unverified. Browser fallback does not enable native alerts.
+| Version | Availability | What to expect |
+| --- | --- | --- |
+| **1.1** | [Pre-release details](https://github.com/njangzaumun/SHINGRA-Android/releases/tag/v1.1) · [1.1 APK](https://github.com/njangzaumun/SHINGRA-Android/releases/download/v1.1/SHINGRA-Android.apk) | Android 8+ web client. The 74,643-byte download uses Android System WebView to load the site. |
+| **Native 2.0** | Private testing · စမ်းသပ်ဆဲ | Native Android screens for Feed, Chat and Profile. No public APK for this version yet. |
 
-[Release notes and SHA-256](https://github.com/njangzaumun/SHINGRA-Android/releases/tag/v1.1) · [Open SHINGRA on the web](https://sr.dailyfreevpn.com/)
+**1.1 စမ်းသပ်ချက်** Android 15 စမ်းသပ်စက်မှာ 1.0 ကနေ 1.1 ကို Update လုပ်နိုင်ခဲ့ပါတယ်။ စမ်းသပ်ဒေတာနဲ့ စာဝင်၊ ဖုန်းဝင် အသိပေးချက်တွေ ပေါ်ခဲ့ပါတယ်။ အဲဒီစက်မှာ WebView က အကောင့်မဝင်ခင် ရပ်သွားပါတယ်။ ဖုန်းအစစ်မှာ အကောင့်ဝင်တာ၊ ဖုန်းခေါ်တာနဲ့ ဖုန်းဝင်သံကို အတည်မပြုနိုင်သေးပါ။
+
+**1.1 testing** The signed update installed on an Android 15 emulator. A separate test build displayed simulated message and call notifications. WebView stopped before sign-in on the emulator. Physical-device login, calls and ringing remain unconfirmed.
+
+## Permissions and privacy · 1.1
+
+| Permission | Why SHINGRA asks |
+| --- | --- |
+| Internet & network state | ပို့စ်တွေကြည့်ဖို့၊ စာပို့ဖို့နဲ့ ဖုန်းခေါ်ဖို့ · Connect to SHINGRA and exchange content. |
+| Camera & microphone | ဗီဒီယို၊ အသံနဲ့ ဖုန်းခေါ်ဆိုမှုအတွက် · Record media or join calls. |
+| Location | တည်နေရာမျှဝေဖို့ ရွေးချယ်တဲ့အခါ · Share a location when you choose. |
+| Notifications & foreground service | စာဝင်၊ ဖုန်းဝင်တာ သိရဖို့ · Keep an optional, visible connection for alerts. |
+| Audio settings | ဖုန်းခေါ်ချိန် အသံထွက်မယ့်နေရာ ရွေးဖို့ · Manage call audio routing. |
+
+လိုအပ်တဲ့အခါပဲ ခွင့်ပြုပါ။ **Settings → Apps → SHINGRA → Permissions** မှာ ပြန်ပြင်နိုင်ပါတယ်။ ကိုယ်မျှဝေမယ့် ပုံ၊ စာနဲ့ လက်ခံမယ့်သူကို မပို့ခင် စစ်ပါ။ Password နဲ့ OTP ကို မည်သူ့ကိုမှ မပေးပါနဲ့။
+
+After signing in, choose **Turn on** for optional alerts. Use **Test in 15s** to try a local alert or **Stop alerts** to disconnect. Alerts use data and battery. Background restrictions, a force stop, ringtone volume and Do Not Disturb can affect delivery or sound.
+
+## Check the 1.1 file
+
+Compare the downloaded APK with the digest below. If the values differ, delete the file. A match confirms identical bytes. It cannot guarantee safety or installation on every phone.
+
+- Android package — `com.dailyfreevpn.shingra`
+- **1.1 APK SHA-256** — `a1e3c20c10f60d1cf1757d58fec01588cf68dfb6d2dada4552544fed571731d1`
+- **Signing certificate SHA-256** — `83483524273907b1e2fc9bb3c16f97cf5cf185abc4fb8028152bdecaacaf8d5f`
+
+[Android developer verification](https://developer.android.com/developer-verification) · [Chrome home screen help](https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&hl=en) · [Contact support](mailto:support@dailyfreevpn.com)
