@@ -10,7 +10,7 @@
 
 SHINGRA ကို Google ရဲ့ ကန့်သတ်ဖြန့်ချိမှုနဲ့ ထုတ်ထားပါတယ်။ ဖိုင်ဒေါင်းလုဒ်ရပြီးရင်တောင် ဖုန်းအတွက် သီးသန့်အတည်ပြုချက် လိုနိုင်ပါတယ်။
 
-1. [မူရင်း 7.2 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.2.apk) ဟုတ်မဟုတ် စစ်ပါ။ မသေချာရင် ခဏရပ်ပြီး [ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို သုံးပါ။
+1. [မူရင်း 7.3 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.3.apk) ဟုတ်မဟုတ် စစ်ပါ။ မသေချာရင် ခဏရပ်ပြီး [ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို သုံးပါ။
 2. စက်အတည်ပြုဖို့ လိုနေရင် [SHINGRA အကူအညီ](mailto:support@dailyfreevpn.com) ကနေ ဖိတ်ကြားချက် သီးသန့်တောင်းပါ။ ဖိတ်ကြားချက်ကို ထည့်သွင်းမယ့် ဖုန်းပေါ်မှာ ဖွင့်ပြီး ပြထားတဲ့ developer ကိုစစ်ပါ။
 3. Google က စက်အတည်ပြုကုဒ် ထုတ်ပေးရင် ယုံကြည်ရတဲ့ အက်ပ်ပိုင်ရှင်နဲ့ပဲ သီးသန့်မျှဝေပါ။ အကောင့်ဝင် OTP နဲ့ စကားဝှက်ကို မပေးပါနဲ့။ ပိုင်ရှင်က စက်ကိုထည့်ပြီးကြောင်း အတည်ပြုပြီးမှ ထပ်စမ်းပါ။ ဖုန်းလုံခြုံရေးစနစ်တွေကို မပိတ်ပါနဲ့။
 
@@ -19,7 +19,7 @@ Under [Google’s limited distribution rules](https://support.google.com/android
 **Update failed / အပ်ဒိတ်မရပါ**
 
 - နေရာလွတ်နဲ့ ဗားရှင်းကို အရင်စစ်ပါ။ စာကြမ်းတွေ ကူးမထားရသေးရင် app ကိုမဖျက်ပါနဲ့။ လက်မှတ်မကိုက်ကြောင်း ပြရင် ရပ်ပြီး အကူအညီတောင်းပါ။
-- Check free space and download the complete APK. Choose **Update** over the original 2.1–7.1 package. Versions 1.1 and 2.0 are separate apps. If the signing certificate conflicts, stop and [verify the download](docs/releases.md) before making changes.
+- Check free space and download the complete APK. Choose **Update** over the original 2.1–7.2 package. Versions 1.1 and 2.0 are separate apps. If the signing certificate conflicts, stop and [verify the download](docs/releases.md) before making changes.
 
 ## Account
 
@@ -31,14 +31,27 @@ Under [Google’s limited distribution rules](https://support.google.com/android
 
 ## Calls
 
-**ဖုန်းကိုင်လိုက်ရင် ပိတ်သွားပါသလား။** 7.1 သုံးနေတဲ့ Android စက်တိုင်းကို [7.2 အပ်ဒိတ်](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.2.apk) အရင်တင်ပါ။ ဝဘ်ဘက်မှာ စာမျက်နှာကို ပြန်ဖွင့်ပါ။
+**Settings → Conversations and focus → Push status** မှာ **Android alerts → Turn on** ကိုနှိပ်ပြီး ဖုန်းက အသိပေးချက်ခွင့် တောင်းရင် **Allow** နှိပ်ပါ။ ဖွင့်ထားပြီးသားဆိုရင် **Stop** မနှိပ်ပါနဲ့။ **Firebase Cloud Messaging** မှာ **Registered** ပေါ်မပေါ် စစ်ပါ။ မပေါ်သေးရင် **Retry registration** ကိုနှိပ်ပြီး **Refresh status** နဲ့ ပြန်စစ်ပါ။
 
-**App closes on Answer** — Update each Android device running 7.1. In 7.2, open **Settings → Support and data → App diagnostics** after a repeat failure. On Android 11+, check whether a recent exit reason is available. Share only the reason and approximate time, with personal details removed.
+**Call sound and vibration** မှာ ဖုန်းမြည်သံနဲ့ အသိပေးချက်ကို စစ်ပါ။ Android 14 နဲ့အထက်မှာ **Lock screen call settings** ကိုနှိပ်ပြီး မျက်နှာပြင်အပြည့်ပြရန် ခွင့်ပြုနိုင်ပါတယ်။ ဒီခွင့်မပေးထားရင် အသိပေးချက်ကနေ ဖုန်းကိုင်နိုင်ပါတယ်။
+
+Go to **Settings → Conversations and focus → Push status**. If alerts are off, choose **Android alerts → Turn on** and allow notifications. If **Stop** is shown, alerts are already on. Look for **Registered** under Firebase Cloud Messaging. If needed, select **Retry registration**, then **Refresh status**.
+
+Check **Call sound and vibration**. On Android 14+, **Lock screen call settings** opens the optional system permission for full-screen incoming calls. You can still use the call notification without it. Return to SHINGRA and tap **Refresh status** after changing settings.
+
+**ဖုန်းပိတ်ထားချိန် စမ်းသပ်နည်း** — အကောင့်ဝင်ထားပြီး Home ခလုတ်နဲ့ ထွက်ပါ။ နောက်တစ်ကြိမ်မှာ မျက်နှာပြင်လော့ခ်ချပြီး သီးခြားအကောင့်ကနေ စမ်းခေါ်ပါ။ ဖုန်းဆက်တင်မှာ **Force stop** လုပ်ထားရင် SHINGRA ကို ပြန်ဖွင့်ပါ။
+
+Test with the app in the background and again with the screen locked. Check app-specific background data and battery restrictions if notifications are delayed. After **Force stop**, [open SHINGRA again](https://developer.android.com/about/versions/15/behavior-changes-all). Firebase registration alone cannot guarantee delivery on a particular network or device. [Android full-screen alerts](https://developer.android.com/develop/ui/views/notifications/time-sensitive) · [Firebase message processing](https://firebase.google.com/docs/cloud-messaging/android/message-priority)
+
+
+**ဖုန်းကိုင်လိုက်ရင် ပိတ်သွားပါသလား။** 7.1 နဲ့ 7.2 သုံးနေတဲ့ Android စက်တွေကို [7.3 အပ်ဒိတ်](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.3.apk) အရင်တင်ပါ။ ဝဘ်ဘက်မှာ စာမျက်နှာကို ပြန်ဖွင့်ပါ။
+
+**App closes on Answer** — Update to 7.3 on each Android device. In 7.3, open **Settings → Support and data → App diagnostics** after a repeat failure. On Android 11+, check whether a recent exit reason is available. Share only the reason and approximate time, with personal details removed.
 
 | အခြေအနေ · Symptom | ဖြေရှင်းနည်း · What to try |
 | --- | --- |
 | Answer / Decline ပဲပေါ်တယ် | အက်ပ်နောက်ကွယ်မှာရှိချိန် ဒီလိုပေါ်နိုင်ပါတယ်။ Bring SHINGRA to the foreground and call again. Expect a full-screen caller view while open. A background call notification can be normal. |
-| ဖုန်းမမြည်ပါ · No alert | **Settings → Notifications → Android alerts** နဲ့ ဖုန်းရဲ့ notification ခွင့်ပြုချက်ကို စစ်ပါ။ Check the call notification channel, ring volume, Do Not Disturb and background restrictions. Lock-screen behavior varies by phone. |
+| ဖုန်းမမြည်ပါ · No alert | **Push status → Android alerts** နဲ့ ဖုန်းရဲ့ notification ခွင့်ပြုချက်ကို စစ်ပါ။ Check the call notification channel, ring volume, Do Not Disturb and background restrictions. Lock-screen behavior varies by phone. |
 | Push မဝင်ပါ · Missing push | **Settings → Conversations and focus → Push status** ကိုဖွင့်ပါ။ Check the SHINGRA connection and Firebase status. If disconnected, reconnect and use **Retry registration** when available. **Registered** confirms registration only. |
 | အသံမကြားပါ · No audio | နှစ်ဖက်စလုံးမှာ **Mute** ကိုစစ်ပါ။ Check microphone permission, in-call volume, the speaker or earpiece and connected Bluetooth devices. For web calls, check browser site permissions too. |
 | ပုံမပေါ်ပါ · No video | **Video call** ရွေးထားပြီး ကင်မရာခွင့်ပေးထားကြောင်း စစ်ပါ။ Close other apps using the camera and try **Flip**. Allow the camera in the web browser. |

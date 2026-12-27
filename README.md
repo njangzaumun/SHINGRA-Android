@@ -8,15 +8,15 @@
 
 Share posts and Reels, chat with friends and take voice or video calls across Android and the [web app](https://sr.dailyfreevpn.com/).
 
-### [⬇ SHINGRA 7.2 APK ဒေါင်းလုဒ်လုပ်ရန် · Download for Android](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.2.apk)
+### [⬇ SHINGRA 7.3 APK ဒေါင်းလုဒ်လုပ်ရန် · Download for Android](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.3.apk)
 
-**Android 8.0+** · 35.28 MB · Native Android · Build 720 · [SHA-256](downloads/SHINGRA-Android-7.2.apk.sha256)
+**Android 8.0+** · 35.28 MB · Native Android · Build 730 · [SHA-256](downloads/SHINGRA-Android-7.3.apk.sha256)
 
 [မြန်မာလမ်းညွှန်](docs/guide-my.md) · [English guide](docs/guide-en.md) · [အခက်အခဲများနှင့် ဖြေရှင်းနည်းများ · Help](SUPPORT.md)
 
-> **7.1 သုံးနေသူများ** — ဖုန်းကိုင်တဲ့အခါ app ပိတ်သွားတဲ့ ပြဿနာကို 7.2 မှာ ပြင်ထားပါတယ်။ အပေါ်က APK ကိုဖွင့်ပြီး **Update** ကိုနှိပ်ပါ။ အဟောင်းကို အရင်ဖျက်စရာမလိုပါ။
+> **7.3 အပ်ဒိတ်** — အက်ပ်ကို နောက်ကွယ်ထားချိန် ဖုန်းနဲ့ စာဝင်အသိပေးချက်တွေကို ပြင်ထားပါတယ်။ အဟောင်းကို မဖျက်ဘဲ အပေါ်က APK ကိုဖွင့်ပြီး **Update** နှိပ်ပါ။
 >
-> **Upgrading from 7.1?** Install 7.2 over your existing app before making or answering calls. Use the APK above. GitHub’s **Download ZIP** is an archive and the **Releases** tab lists older builds.
+> **Upgrading to 7.3?** Open the APK and select **Update**. Check [background call settings](SUPPORT.md#calls) after updating. Use the APK above. GitHub’s ZIP and older Releases entries are for archival use.
 
 <p align="center">
   <a href="screenshots/7.2/my-feed.png"><img src="screenshots/7.2/my-feed.png" width="30%" alt="SHINGRA feed in Burmese"></a>
@@ -34,11 +34,15 @@ Open the APK and choose **Install** or **Update**. Sign in with your existing SH
 
 **Limited distribution** · Some devices require approval from the developer. Downloading the APK alone does not authorize a device. [Installation help](SUPPORT.md#installation) · [Google’s device authorization guide](https://support.google.com/android-developer-console/answer/17131204?hl=en)
 
-## ဖုန်းခေါ်ဆိုမှု · Calls in 7.2
+## ဖုန်းခေါ်ဆိုမှု · Calls in 7.3
 
-App ကိုဖွင့်ထားချိန် ဖုန်းဝင်လာရင် ခေါ်သူနဲ့ ခေါ်ဆိုမှုအမျိုးအစားကို မျက်နှာပြင်အပြည့် မြင်ရပါတယ်။ နောက်ကွယ်မှာ အလုပ်လုပ်နေချိန် ဖုန်းဝင်တာသိရဖို့ **Settings → Notifications → Android alerts** ကို ဖွင့်ထားပါ။
+**Settings → Conversations and focus → Push status** မှာ **Android alerts → Turn on** ကိုနှိပ်ပြီး ဖုန်းက အသိပေးချက်ခွင့် တောင်းရင် **Allow** နှိပ်ပါ။ ဖွင့်ထားပြီးသားဆိုရင် **Stop** မနှိပ်ပါနဲ့။ **Firebase Cloud Messaging** မှာ **Registered** ပေါ်မပေါ် စစ်ပါ။ မပေါ်သေးရင် **Retry registration** ကိုနှိပ်ပြီး **Refresh status** နဲ့ ပြန်စစ်ပါ။
 
-The open app shows a full-screen incoming call. In the background, Android 12+ can show **Answer** and **Decline** in a call notification. Lock-screen behavior depends on your device and alert settings.
+**Call sound and vibration** မှာ ဖုန်းမြည်သံနဲ့ အသိပေးချက်ကို စစ်ပါ။ Android 14 နဲ့အထက်မှာ **Lock screen call settings** ကိုနှိပ်ပြီး မျက်နှာပြင်အပြည့်ပြရန် ခွင့်ပြုနိုင်ပါတယ်။ ဒီခွင့်မပေးထားရင် အသိပေးချက်ကနေ ဖုန်းကိုင်နိုင်ပါတယ်။
+
+Go to **Settings → Conversations and focus → Push status**. If alerts are off, choose **Android alerts → Turn on** and allow notifications. If **Stop** is shown, alerts are already on. Look for **Registered** under Firebase Cloud Messaging. If needed, select **Retry registration**, then **Refresh status**.
+
+Check **Call sound and vibration**. On Android 14+, **Lock screen call settings** opens the optional system permission for full-screen incoming calls. You can still use the call notification without it. Return to SHINGRA and tap **Refresh status** after changing settings.
 
 <p align="center">
   <a href="screenshots/7.2/incoming-video.png"><img src="screenshots/7.2/incoming-video.png" width="36%" alt="Incoming video call with Answer and Decline"></a>
