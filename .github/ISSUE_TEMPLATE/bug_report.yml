@@ -1,0 +1,71 @@
+name: "အမှားတင်ပြရန် · Bug report"
+description: "Report a problem in SHINGRA for Android. အများမြင်နိုင်ပါတယ်။"
+title: "[Android] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **အများမြင်နိုင်ပါတယ်။** OTP၊ ဖုန်းနံပါတ်၊ အီးမေးလ်၊ စက်ကုဒ်၊ ကိုယ်ရေးစာနဲ့ မှတ်တမ်းအပြည့်အစုံ မထည့်ပါနဲ့။
+
+        This report is public. Leave out passwords, personal details, login links, private media and logs. For account help or security reports, email [support@dailyfreevpn.com](mailto:support@dailyfreevpn.com) privately.
+        [အကူအညီ · Troubleshooting](https://github.com/njangzaumun/SHINGRA-Android/blob/main/SUPPORT.md)
+  - type: dropdown
+    id: area
+    attributes:
+      label: "ဘယ်နေရာမှာ ဖြစ်ပါသလဲ · Area"
+      options:
+        - "Install or update"
+        - "Sign-in interface"
+        - "Voice call"
+        - "Video call"
+        - "Notifications"
+        - "Chat"
+        - "Feed, Reels or Live"
+        - "Upload or download"
+        - "Profile or settings"
+        - "Language or display"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: "SHINGRA ဗားရှင်း၊ Android ဗားရှင်းနဲ့ ဖုန်းမော်ဒယ် · App, Android and model"
+      placeholder: "SHINGRA 7.2, Android 14, Pixel 7"
+      description: "ဖုန်းနံပါတ်၊ IMEI မထည့်ပါနဲ့။ No serial numbers or device IDs."
+    validations:
+      required: true
+  - type: dropdown
+    id: direction
+    attributes:
+      label: "ဖုန်းခေါ်ဆိုမှုဖြစ်ရင် · Call direction"
+      options:
+        - "Android → Web"
+        - "Web → Android"
+        - "Android → Android"
+        - "Group call"
+        - "Other"
+  - type: dropdown
+    id: state
+    attributes:
+      label: "အက်ပ်အခြေအနေ · App state when it happened"
+      options:
+        - "App open"
+        - "App in background"
+        - "Screen locked"
+        - "During installation"
+        - "Unknown"
+  - type: textarea
+    id: steps
+    attributes:
+      label: "ဘယ်လိုလုပ်ခဲ့ပါသလဲ · Steps to reproduce"
+      description: "ဥပမာ — Chat ဖွင့်ပြီး Video call နှိပ်ခဲ့တယ်။ Include the last button you tapped."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "မျှော်လင့်ထားတာနဲ့ တကယ်ဖြစ်တာ · Expected and actual result"
+      description: "အမှားစာသားပါရင် ကိုယ်ရေးအချက်တွေ ဖယ်ပါ။ Remove sensitive details from any error message."
+    validations:
+      required: true

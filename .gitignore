@@ -1,0 +1,21 @@
+# Only distribution files belong in the public workspace.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SUPPORT.md
+!/SECURITY.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.yml
+!/assets/
+!/assets/shingra.png
+!/docs/
+!/docs/*.md
+!/downloads/
+!/downloads/SHINGRA-Android-[0-9]*.apk
+!/downloads/SHINGRA-Android-[0-9]*.apk.sha256
+!/downloads/latest.json
+!/screenshots/
+!/screenshots/[0-9]*/
+!/screenshots/[0-9]*/*.png
