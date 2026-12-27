@@ -1,7 +1,7 @@
 {
   "package": "com.dailyfreevpn.shingra.mobile",
-  "versionCode": 600,
-  "versionName": "6.0",
-  "sha256": "b4ab5b7a93df63d9fd2a6e27b2ddccf735307839e365bf947be7800bc29dd903",
-  "bytes": 33735329
+  "versionCode": 610,
+  "versionName": "6.1",
+  "sha256": "80acb86481051ae0e2801c22df63b2527c868a1d7d7fe252b16ae21d01b8ba6d",
+  "bytes": 33767752
 }
