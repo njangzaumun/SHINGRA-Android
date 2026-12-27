@@ -1,13 +1,16 @@
 [Home](../README.md) · [မြန်မာ](guide-my.md) · [Troubleshooting](../SUPPORT.md)
 
-# Using SHINGRA 7.3 on Android
+# Using SHINGRA 7.4 on Android
 
-[Download the APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.3.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
+[Download the APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.4.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
 
 ## Install or update
 
-1. On an Android 8.0 or newer phone or tablet, download **SHINGRA-Android-7.3.apk**. Open the file from Downloads. [Check the file and signature](releases.md) if you are unsure about its origin.
-2. For a first installation, choose **Install → Open**. For original builds 2.1 through 7.2, choose **Update**. Keep the installed app and your local drafts. Versions 1.1 and 2.0 used a different package, so sign in again in the new app.
+1. On an Android 8.0 or newer phone or tablet, download **SHINGRA-Android-7.4.apk**. Open the file from Downloads. [Check the file and signature](releases.md) if you are unsure about its origin.
+2. For a first installation, choose **Install → Open**. For original builds 2.1 through 7.3, choose **Update**. Keep the installed app and your local drafts. Versions 1.1 and 2.0 used a different package, so sign in again in the new app.
+
+   **On first launch**, choose **Allow** if Android asks for notification permission. On Android 13+ the app asks once automatically. Android 8–12 have no runtime notification prompt. With permission and a signed-in account, SHINGRA connects background calls and messages automatically. Existing grants are reused.
+
 3. If the installer reports **App not verified**, follow [device authorization help](../SUPPORT.md#installation). The [web app](https://sr.dailyfreevpn.com/) is available while you wait.
 4. For subsequent releases, use **Settings → Check for updates**.
 
@@ -31,9 +34,9 @@ Already use SHINGRA on the web? Sign in to that account first. Open **Settings �
 4. The open app displays the caller on a full screen. Tap **Answer** to join or **Decline** to dismiss. When the app is in the background, Android 12+ can show both actions in the call notification.
 5. Use **Mute** to stop sending audio, **Speaker** to change the output and **Flip** to switch cameras. On supported devices, **PiP** moves the call into a small window. Your microphone and camera can remain live. Tap **End** to finish.
 
-Go to **Settings → Conversations and focus → Push status**. If alerts are off, choose **Android alerts → Turn on** and allow notifications. If **Stop** is shown, alerts are already on. Look for **Registered** under Firebase Cloud Messaging. If needed, select **Retry registration**, then **Refresh status**.
+Choosing **Stop** or **Don’t allow** keeps alerts off. Microphone and camera access are requested separately when needed. If full-screen calls are unavailable, answer from the call notification. [Troubleshoot calls](../SUPPORT.md#calls)
 
-Check **Call sound and vibration**. On Android 14+, **Lock screen call settings** opens the optional system permission for full-screen incoming calls. You can still use the call notification without it. Return to SHINGRA and tap **Refresh status** after changing settings. Registration is separate from delivery. [Troubleshoot background calls](../SUPPORT.md#calls)
+To check a missing alert, open **Settings → Conversations and focus → Push status**. Registration confirms that the service accepted the device. Delivery also depends on the network and device settings.
 
 **Group calls** — Open a group and use the group icon to start or join. To create a group, choose **Chat → New conversation → New group chat** and select 2–15 other people. Group calls connect participants directly to one another. Each additional connection can increase upload use.
 

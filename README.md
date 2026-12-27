@@ -8,15 +8,15 @@
 
 Share posts and Reels, chat with friends and take voice or video calls across Android and the [web app](https://sr.dailyfreevpn.com/).
 
-### [⬇ SHINGRA 7.3 APK ဒေါင်းလုဒ်လုပ်ရန် · Download for Android](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.3.apk)
+### [⬇ SHINGRA 7.4 APK ဒေါင်းလုဒ်လုပ်ရန် · Download for Android](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.4.apk)
 
-**Android 8.0+** · 35.28 MB · Native Android · Build 730 · [SHA-256](downloads/SHINGRA-Android-7.3.apk.sha256)
+**Android 8.0+** · 35.28 MB · Native Android · Build 740 · [SHA-256](downloads/SHINGRA-Android-7.4.apk.sha256)
 
 [မြန်မာလမ်းညွှန်](docs/guide-my.md) · [English guide](docs/guide-en.md) · [အခက်အခဲများနှင့် ဖြေရှင်းနည်းများ · Help](SUPPORT.md)
 
-> **7.3 အပ်ဒိတ်** — အက်ပ်ကို နောက်ကွယ်ထားချိန် ဖုန်းနဲ့ စာဝင်အသိပေးချက်တွေကို ပြင်ထားပါတယ်။ အဟောင်းကို မဖျက်ဘဲ အပေါ်က APK ကိုဖွင့်ပြီး **Update** နှိပ်ပါ။
+> **7.4 အပ်ဒိတ်** — အဟောင်းကို မဖျက်ဘဲ APK ကိုဖွင့်ပြီး **Update → Open** နှိပ်ပါ။ ဖုန်းနဲ့ စာဝင်ဖို့ Settings ထဲမှာ သီးသန့်ဖွင့်စရာ မလိုတော့ပါ။
 >
-> **Upgrading to 7.3?** Open the APK and select **Update**. Check [background call settings](SUPPORT.md#calls) after updating. Use the APK above. GitHub’s ZIP and older Releases entries are for archival use.
+> **Upgrading to 7.4?** Open the APK above, select **Update**, then open SHINGRA once. GitHub’s ZIP and older Releases entries are for archival use.
 
 <p align="center">
   <a href="screenshots/7.2/my-feed.png"><img src="screenshots/7.2/my-feed.png" width="30%" alt="SHINGRA feed in Burmese"></a>
@@ -34,15 +34,15 @@ Open the APK and choose **Install** or **Update**. Sign in with your existing SH
 
 **Limited distribution** · Some devices require approval from the developer. Downloading the APK alone does not authorize a device. [Installation help](SUPPORT.md#installation) · [Google’s device authorization guide](https://support.google.com/android-developer-console/answer/17131204?hl=en)
 
-## ဖုန်းခေါ်ဆိုမှု · Calls in 7.3
+## အလိုအလျောက် အသိပေးချက်များ · Background calls and messages
 
-**Settings → Conversations and focus → Push status** မှာ **Android alerts → Turn on** ကိုနှိပ်ပြီး ဖုန်းက အသိပေးချက်ခွင့် တောင်းရင် **Allow** နှိပ်ပါ။ ဖွင့်ထားပြီးသားဆိုရင် **Stop** မနှိပ်ပါနဲ့။ **Firebase Cloud Messaging** မှာ **Registered** ပေါ်မပေါ် စစ်ပါ။ မပေါ်သေးရင် **Retry registration** ကိုနှိပ်ပြီး **Refresh status** နဲ့ ပြန်စစ်ပါ။
+**ပထမဆုံးဖွင့်ချိန်** Android 13 နဲ့အထက်မှာ အသိပေးချက်ခွင့် တောင်းလာရင် **Allow** တစ်ကြိမ်နှိပ်ပါ။ အရင်က ခွင့်ပြုပြီးသားဆိုရင် ထပ်မမေးပါဘူး။ Android 8–12 မှာ အဲဒီခွင့်ပြုချက်မေးခွန်း မပေါ်ပါ။ အကောင့်ဝင်ပြီး အသိပေးချက်ခွင့်ရှိတာနဲ့ နောက်ကွယ်မှာ ဖုန်းနဲ့စာ ဝင်နိုင်ဖို့ အလိုအလျောက် ချိတ်ပေးပါတယ်။
 
-**Call sound and vibration** မှာ ဖုန်းမြည်သံနဲ့ အသိပေးချက်ကို စစ်ပါ။ Android 14 နဲ့အထက်မှာ **Lock screen call settings** ကိုနှိပ်ပြီး မျက်နှာပြင်အပြည့်ပြရန် ခွင့်ပြုနိုင်ပါတယ်။ ဒီခွင့်မပေးထားရင် အသိပေးချက်ကနေ ဖုန်းကိုင်နိုင်ပါတယ်။
+ကိုယ်တိုင် **Stop** သို့မဟုတ် **Don’t allow** ရွေးထားရင် အလိုအလျောက် ပြန်မဖွင့်ပါ။ ဖုန်းပြောဖို့ မိုက်ခရိုဖုန်း၊ ဗီဒီယိုအတွက် ကင်မရာကို လိုအပ်ချိန်မှ ခွင့်တောင်းပါမယ်။ မျက်နှာပြင်အပြည့်ပြခွင့် မရသေးရင် အသိပေးချက်ကနေ ဖုန်းကိုင်နိုင်ပါတယ်။
 
-Go to **Settings → Conversations and focus → Push status**. If alerts are off, choose **Android alerts → Turn on** and allow notifications. If **Stop** is shown, alerts are already on. Look for **Registered** under Firebase Cloud Messaging. If needed, select **Retry registration**, then **Refresh status**.
+**On first launch**, choose **Allow** if Android asks for notification permission. On Android 13+ the app asks once automatically. Android 8–12 have no runtime notification prompt. With permission and a signed-in account, SHINGRA connects background calls and messages automatically. Existing grants are reused.
 
-Check **Call sound and vibration**. On Android 14+, **Lock screen call settings** opens the optional system permission for full-screen incoming calls. You can still use the call notification without it. Return to SHINGRA and tap **Refresh status** after changing settings.
+Choosing **Stop** or **Don’t allow** keeps alerts off. Microphone and camera access are requested separately when needed. If full-screen calls are unavailable, answer from the call notification. [Help with alerts](SUPPORT.md#calls)
 
 <p align="center">
   <a href="screenshots/7.2/incoming-video.png"><img src="screenshots/7.2/incoming-video.png" width="36%" alt="Incoming video call with Answer and Decline"></a>
