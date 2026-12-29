@@ -1,13 +1,13 @@
 [Home](../README.md) · [မြန်မာ](guide-my.md) · [Troubleshooting](../SUPPORT.md)
 
-# Using SHINGRA 7.4 on Android
+# Using SHINGRA 7.5 on Android
 
-[Download the APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.4.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
+[Download the APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.5.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
 
 ## Install or update
 
-1. On an Android 8.0 or newer phone or tablet, download **SHINGRA-Android-7.4.apk**. Open the file from Downloads. [Check the file and signature](releases.md) if you are unsure about its origin.
-2. For a first installation, choose **Install → Open**. For original builds 2.1 through 7.3, choose **Update**. Keep the installed app and your local drafts. Versions 1.1 and 2.0 used a different package, so sign in again in the new app.
+1. On an Android 8.0 or newer phone or tablet, download **SHINGRA-Android-7.5.apk**. Open the file from Downloads. [Check the file and signature](releases.md) if you are unsure about its origin.
+2. For a first installation, choose **Install → Open**. For original builds 2.1 through 7.4, choose **Update**. Keep the installed app and your local drafts. Versions 1.1 and 2.0 used a different package, so sign in again in the new app.
 
    **On first launch**, choose **Allow** if Android asks for notification permission. On Android 13+ the app asks once automatically. Android 8–12 have no runtime notification prompt. With permission and a signed-in account, SHINGRA connects background calls and messages automatically. Existing grants are reused.
 

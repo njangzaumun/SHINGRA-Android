@@ -8,15 +8,19 @@
 
 Share posts and Reels, chat with friends and take voice or video calls across Android and the [web app](https://sr.dailyfreevpn.com/).
 
-### [⬇ SHINGRA 7.4 APK ဒေါင်းလုဒ်လုပ်ရန် · Download for Android](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.4.apk)
+### [⬇ SHINGRA 7.5 APK ဒေါင်းလုဒ်လုပ်ရန် · Download for Android](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.5.apk)
 
-**Android 8.0+** · 35.28 MB · Native Android · Build 740 · [SHA-256](downloads/SHINGRA-Android-7.4.apk.sha256)
+**Android 8.0+** · 44.71 MB · Native Android · Build 750 · [SHA-256](downloads/SHINGRA-Android-7.5.apk.sha256)
 
 [မြန်မာလမ်းညွှန်](docs/guide-my.md) · [English guide](docs/guide-en.md) · [အခက်အခဲများနှင့် ဖြေရှင်းနည်းများ · Help](SUPPORT.md)
 
-> **7.4 အပ်ဒိတ်** — အဟောင်းကို မဖျက်ဘဲ APK ကိုဖွင့်ပြီး **Update → Open** နှိပ်ပါ။ ဖုန်းနဲ့ စာဝင်ဖို့ Settings ထဲမှာ သီးသန့်ဖွင့်စရာ မလိုတော့ပါ။
+ဖုန်းနဲ့ တက်ဘလက်အတွက် APK တစ်ဖိုင်တည်းမှာ ARM နဲ့ Intel 32-bit၊ 64-bit နှစ်မျိုးလုံး ပါပါတယ်။ တည်နေရာစနစ်မပါတဲ့စက်မှာလည်း သုံးနိုင်ပါတယ်။ ကွန်ပျူတာနဲ့ Chromebook မှာ [SHINGRA ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို ဖွင့်ပါ။ Browser မှာ **Install** ပါရင် တပ်ဆင်နိုင်ပါတယ်။
+
+7.5 adds 32-bit x86 alongside ARMv7, ARM64 and x86-64. Location hardware is optional. On desktop or Chromebook, open [SHINGRA on the web](https://sr.dailyfreevpn.com/) and use the browser’s Install option where available.
+
+> **7.5 အပ်ဒိတ်** — အဟောင်းကို မဖျက်ဘဲ APK ကိုဖွင့်ပြီး **Update → Open** နှိပ်ပါ။ ဖုန်းနဲ့ စာဝင်ဖို့ Settings ထဲမှာ သီးသန့်ဖွင့်စရာ မလိုတော့ပါ။
 >
-> **Upgrading to 7.4?** Open the APK above, select **Update**, then open SHINGRA once. GitHub’s ZIP and older Releases entries are for archival use.
+> **Upgrading to 7.5?** Open the APK above, select **Update**, then open SHINGRA once. GitHub’s ZIP and older Releases entries are for archival use.
 
 <p align="center">
   <a href="screenshots/7.2/my-feed.png"><img src="screenshots/7.2/my-feed.png" width="30%" alt="SHINGRA feed in Burmese"></a>
