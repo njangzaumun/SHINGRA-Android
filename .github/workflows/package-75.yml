@@ -1,0 +1,34 @@
+name: Verify SHINGRA 7.5 distribution
+on:
+  push:
+    branches: [package/shingra-7.5]
+    paths: ['.github/workflows/package-75.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.repository == 'njangzaumun/SHINGRA-Android' && github.event.before == '5a3d2e0d173b915aae7ec1c082b779ae736a9336'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: |
+            .github
+            package
+      - name: Verify signed APK and stage on packaging branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p downloads
+          apk=downloads/SHINGRA-Android-7.5.apk
+          cat package/part-0{0,1,2,3} > "$apk"
+          echo "f1adf33fbe53a634c73fd9e5b80d66739bb4c9eecf94b1ceef2748584313995b  $apk" | sha256sum -c -
+          tools=$(find "$ANDROID_HOME/build-tools" -name apksigner -type f | sort -V | tail -1)
+          "$tools" verify --print-certs-pem "$apk" > "$RUNNER_TEMP/signer.txt"
+          test "$(grep -c '^-----BEGIN CERTIFICATE-----' "$RUNNER_TEMP/signer.txt")" = 1
+          test "$(openssl x509 -in "$RUNNER_TEMP/signer.txt" -outform DER | sha256sum | cut -d' ' -f1)" = 3f0f4c1a089510b70f7d06feeb3637ebc0ff3e3c13f6d1c2e98c0e4bd3f18208
+          git add --sparse -- "$apk"
+          git rm -- package/part-0{0,1,2,3}
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m 'Verify SHINGRA 7.5 APK digest and release certificate'
+          git push origin HEAD:refs/heads/package/shingra-7.5
