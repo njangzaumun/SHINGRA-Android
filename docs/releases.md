@@ -26,6 +26,14 @@ All 86 automated tests passed. Android lint found no issues. Checks covered the 
 
 Android 14 အစမ်းစက်မှာ 7.4 ကနေ 7.5 ကို အပ်ဒိတ်လုပ်ပြီး ဖုန်းနဲ့ တက်ဘလက်အရွယ်အစားတွေမှာ အကောင့်ဝင်မျက်နှာပြင်ကို စမ်းထားပါတယ်။ စက်အစစ်ပေါ်က ကင်မရာ၊ ဖုန်းခေါ်ဆိုမှုနဲ့ အသိပေးချက်တွေကို ထပ်စစ်ဖို့ လိုပါသေးတယ်။
 
+**Voice and video checks for 7.5**
+
+On Android 14, a local test loaded the distributed APK's WebRTC library and verified incoming audio packets and decoded video frames on both peers. Two browser clients using temporary accounts and synthetic media completed audio, video and group calls on an isolated server copy. The checks covered microphone and camera controls, cancelling before capture, declining a call and releasing media. Separate tests passed over direct WebRTC, TURN over UDP and TCP, and the server media fallback. Physical phones, carrier handoff, background ringing and real microphone quality remain unverified.
+
+**အသံနဲ့ ဗီဒီယို စမ်းသပ်မှု**
+
+Android 14 စမ်းသပ်စက်မှာ 7.5 APK ရဲ့ WebRTC စနစ်က နှစ်ဖက်လုံး အသံဒေတာ လက်ခံပြီး ဗီဒီယိုဖရိမ်တွေကို ဖတ်နိုင်ပါတယ်။ သီးခြားစမ်းသပ်အကောင့်တွေနဲ့ အသံ၊ ဗီဒီယို၊ အုပ်စုခေါ်ဆိုမှု၊ မိုက်နဲ့ ကင်မရာ ပိတ်ဖွင့်တာ၊ ခေါ်ဆိုမှု ပယ်ဖျက်တာတွေ စမ်းထားပါတယ်။ တိုက်ရိုက်ချိတ်ဆက်မှု၊ TURN နဲ့ ဆာဗာကတစ်ဆင့် ဆက်သွယ်မှုတွေကို စစ်ထားပါတယ်။ ဖုန်းအစစ်နှစ်လုံးရဲ့ အသံအရည်အသွေးနဲ့ နောက်ခံဖုန်းဝင်သံတွေကို ထပ်စစ်ဖို့ လိုပါတယ်။
+
 ### ဖိုင်စစ်ဆေးရန် · Verify the download
 
 ဖိုင်ရဲ့ SHA-256 နဲ့ လက်မှတ်ရဲ့ SHA-256 က သီးခြားတန်ဖိုးတွေပါ။ သက်ဆိုင်တဲ့ တန်ဖိုးနဲ့ တိုက်စစ်ပါ။ မတူရင် မထည့်သွင်းဘဲ [သီးသန့်ဆက်သွယ်ပါ](../SECURITY.md)။
