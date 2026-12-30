@@ -2,6 +2,16 @@
 
 # ဗားရှင်းမှတ်တမ်းနဲ့ ဖိုင်စစ်ဆေးနည်း · Releases
 
+## 7.6.3 · 30 December 2026
+
+**[SHINGRA-Android-7.6.3.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.3.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.3.apk.sha256) · Build 763
+
+Chat မှာ **All၊ Unread၊ Groups** ပဲ ကျန်ပါတယ်။ စာပို့ဖို့နဲ့ အဖွဲ့အသစ်ဖွဲ့ဖို့ ညာဘက်အပေါ်က ကိုယ်ပုံကို နှိပ်ပါ။ Settings ထဲက အမျိုးအစားတစ်ခုစီ သီးခြားဖွင့်နိုင်ပြီး Back နှိပ်ရင် ဝင်ခဲ့တဲ့ မီနူးကို ပြန်ရောက်ပါမယ်။
+
+Chat opens with search and three filters. Use the top-right avatar for new messages and groups. Each Settings category opens on its own screen. Back returns you to the menu you came from.
+
+SHA-256 `9ee12e79048ea5c25239ecc34f8f2ff53be61754dbabac7f62fa0b8e81d8459c`
+
 ## 7.6.2 · 30 December 2026
 
 **[SHINGRA-Android-7.6.2.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.2.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.2.apk.sha256) · Build 762
