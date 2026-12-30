@@ -1,18 +1,18 @@
 [Home](../README.md) · [မြန်မာ](guide-my.md) · [Troubleshooting](../SUPPORT.md)
 
-# Using SHINGRA 7.6.3 on Android
+# Using SHINGRA 7.6.4 on Android
 
-[Download the APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.3.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
+[Download the APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.4.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
 
 ## Install or update
 
-1. On an Android 8.0 or newer phone or tablet, download **SHINGRA-Android-7.6.3.apk**. Open the file from Downloads. [Check the file and signature](releases.md) if you are unsure about its origin.
+1. On an Android 8.0 or newer phone or tablet, download **SHINGRA-Android-7.6.4.apk**. Open the file from Downloads. [Check the file and signature](releases.md) if you are unsure about its origin.
 2. For a first installation, choose **Install → Open**. For original builds 2.1 through 7.5, choose **Update**. Keep the installed app and your local drafts. Versions 1.1 and 2.0 used a different package, so sign in again in the new app.
 
    **On first launch**, choose **Allow** if Android asks for notification permission. On Android 13+ the app asks once automatically. Android 8–12 have no runtime notification prompt. With permission and a signed-in account, SHINGRA connects background calls and messages automatically. Existing grants are reused.
 
 3. If the installer reports **App not verified**, follow [device authorization help](../SUPPORT.md#installation). The [web app](https://sr.dailyfreevpn.com/) is available while you wait.
-4. After installing 7.6.3, the app checks for updates when opened. You can also tap the download icon on the sign-in screen or **Settings → Check for updates**. Choose **Later** to keep using the app or **Update** to download. If Android asks, allow installation from SHINGRA, return to the app and confirm **Update**.
+4. After installing 7.6.4, the app checks for updates when opened. You can also tap the download icon on the sign-in screen or **Settings → Check for updates**. Choose **Later** to keep using the app or **Update** to download. If Android asks, allow installation from SHINGRA, return to the app and confirm **Update**.
 
 ## Sign in or link an account
 
@@ -44,13 +44,13 @@ To check a missing alert, open **Settings → Conversations and focus → Push s
 
 | Feature | What you can do |
 | --- | --- |
-| Chat | Keep up to three conversations at the top with **Pin chat**. Most recent conversations appear first within each section. Choose **All**, **Unread** or **Groups**. Tap your avatar at the top right for **New message** or **New group chat**. Your drafts, pins and muted chats are preserved. Tap a message to reply, forward or react. |
+| Chat | Keep up to three conversations at the top with **Pin chat**. Most recent conversations appear first within each section. Choose **All**, **Unread** or **Groups**. Tap your avatar at the top right for **New message** or **New group chat**. The same Chat menu contains archived chats, starred messages, transfers and call history. Your drafts, pins and muted chats are preserved. Tap a message to reply, forward or react. |
 | Voice and scheduled messages | Record up to three minutes of audio. Schedule text up to six days ahead. Stay signed in. Android can delay delivery until it has a network connection and can run the job. |
-| Feed and Profile | Pull down at the top to refresh. Open **Profile → Posts** for posts including text, pin a post, edit your cover or share a profile QR code. |
+| Feed and Profile | Choose **Saved** or **Liked** with the filter icon in Feed. Open **Profile → Tools → My content** for Lists, Reposts, Playlists or Story Archive. Pull down at the top to refresh. Open **Profile → Posts** for posts including text, pin a post, edit your cover or share a profile QR code. |
 | Create | From the feed, open the post editor. Check the text count and audience, then tap **Publish** when ready. Capture or choose media, crop, rotate, adjust color or add a caption. Trim, mute or change video speed from 0.5× to 2×. Review the audience before publishing. Try a poll, a thread, a 24-hour note or a scheduled text post. |
-| Reels and Live | Organize Reels in playlists. Watch via **Feed → Live** or broadcast from **Settings → Create → Live**. Viewers can watch without transmitting audio or video. Smaller audiences need less upload bandwidth from the host. |
-| Pages | Open **My Pages** for roles, activity, draft text, scheduling, Page posts and text replies. Manage invitations, followers and blocking in Connections. Some administration tools require the web app. |
-| Settings | Open **Page tools** to manage Pages or **Your account** for sign-in and account options. Each category opens separately. Back returns to your previous menu. Search for an option or long-press it to pin up to four shortcuts. Choose **Language** to change the interface. The 106 language choices include machine-assisted translations. Some labels fall back to English. Posts and messages keep their original language. |
+| Reels and Live | Organize Reels in playlists. Watch via **Feed → Live** or broadcast from **Profile → Tools → Create → Live**. Viewers can watch without transmitting audio or video. Smaller audiences need less upload bandwidth from the host. |
+| Pages | Open **Profile → Tools → Page tools → My Pages** for roles, activity, draft text, scheduling, Page posts and text replies. Manage invitations, followers and blocking in Connections. Some administration tools require the web app. |
+| Settings | Open **Your account** for sign-in and account options. Each category opens separately. Back returns to your previous menu. Search for an option or long-press it to pin up to four shortcuts. Choose **Language** to change the interface. The 106 language choices include machine-assisted translations. Some labels fall back to English. Posts and messages keep their original language. |
 
 ## Permissions and privacy
 
@@ -65,7 +65,7 @@ To check a missing alert, open **Settings → Conversations and focus → Push s
 
 **Sync pinned settings** copies matching shortcuts on request. Platform-specific shortcuts stay on their device. Confirm each transfer of draft text to or from your account. Other signed-in devices can read synced text. Attachments and audience choices stay local.
 
-Recent feed text, conversations and drafts can occupy up to 48 encrypted cache entries for up to seven days. Uploads and downloads need connectivity. Open **Settings → Support and data → Transfers** to check progress, including on Android 8 and 9. Android 10+ also saves downloaded files under **Downloads → SHINGRA**.
+Recent feed text, conversations and drafts can occupy up to 48 encrypted cache entries for up to seven days. Uploads and downloads need connectivity. Open **Chat → top-right avatar → Transfers** to check progress, including on Android 8 and 9. Android 10+ also saves downloaded files under **Downloads → SHINGRA**.
 
 Sign-out clears the temporary cache and cancels queued transfers. Downloads and imports can remain on the device. Long-press a saved item in the offline library to review deletion. Local imports support photos and MP4 videos up to 128 MiB. Animated GIF attachments are limited to 4 MiB, 1,280 pixels per side and 1,048,576 pixels in total.
 

@@ -2,6 +2,16 @@
 
 # ဗားရှင်းမှတ်တမ်းနဲ့ ဖိုင်စစ်ဆေးနည်း · Releases
 
+## 7.6.4 · 30 December 2026
+
+**[SHINGRA-Android-7.6.4.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.4.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.4.apk.sha256) · Build 764
+
+**Saved** နဲ့ **Liked** ကို Feed ထဲက စစ်ထုတ်ခလုတ်မှာ ရွေးပါ။ ကိုယ်ပိုင်အကြောင်းအရာနဲ့ Page စီမံဖို့ **Profile → Tools** ကို ဖွင့်ပါ။ စာကြယ်တပ်ထားတာ၊ သိမ်းထားတဲ့ ချတ်တွေ၊ ဖုန်းခေါ်မှတ်တမ်းနဲ့ ဖိုင်လွှဲတာတွေကို **Chat** ထဲက ညာဘက်အပေါ် ကိုယ်ပုံကို နှိပ်ပြီး ကြည့်ပါ။
+
+Choose **Saved** or **Liked** from the feed filter. Open **Profile → Tools** to manage your content, create a post or manage Pages. The Chat menu contains archived conversations, starred messages, transfers and recent calls. Settings now has eight preference categories.
+
+SHA-256 `d31752f3884dee2cb03bf893c8e50dee66c974774bd90e02f5590d62f9357d95`
+
 ## 7.6.3 · 30 December 2026
 
 **[SHINGRA-Android-7.6.3.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.3.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.3.apk.sha256) · Build 763
