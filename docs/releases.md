@@ -2,6 +2,22 @@
 
 # ဗားရှင်းမှတ်တမ်းနဲ့ ဖိုင်စစ်ဆေးနည်း · Releases
 
+## 7.6.6 · 30 December 2026
+
+**[SHINGRA-Android-7.6.6.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.6.apk.sha256) · Build 766
+
+7.6.5 သုံးနေသူတွေ အင်တာနက်ချိတ်ပြီး SHINGRA ဖွင့်တဲ့အခါ **ဗားရှင်းအသစ် ရပါပြီ** လို့ ပေါ်လာရင် **အပ်ဒိတ်လုပ်မယ်** ကို နှိပ်ပြီး Android မှာ အတည်ပြုပါ။ နောက်မှ တင်ချင်ရင် **နောက်မှ** ကို နှိပ်ပါ။
+
+Feed မှာ **အားလုံး၊ သူငယ်ချင်းများ၊ သင့်အတွက်** အစီအစဉ်နဲ့ ရွေးနိုင်ပါပြီ။ မှတ်ချက်ရေးခွင့်ရှိတဲ့ ပို့စ်အောက်မှာ ကိုယ့်ပရိုဖိုင်ပုံဘေးက စာရေးကွက်ကိုနှိပ်ပြီး စာရိုက်ပါ။ အီမိုဂျီ ထည့်လို့ရပါတယ်။ ပို့ဖို့ မြှားပုံကို နှိပ်ပါ။ မှတ်ချက်တစ်ခုကို စာပြန်ဖို့ **ပြန်ဖြေမယ်** ကို နှိပ်ပါ။
+
+Open SHINGRA 7.6.5 while online. Choose **Update** and confirm in Android, or select **Later**. Keep your existing installation.
+
+Feed opens with **All**, **Friends** and **For you**. Where comments are allowed, tap the field beside your photo under a post. Type a comment or choose an emoji, then tap the send arrow. Open the comments and tap **Reply** to respond to someone. Check the name above the field or tap × to cancel the reply.
+
+Chats now opens straight to the conversation list. Profile, Settings, Reels and the sign-in screen also have updated layouts.
+
+SHA-256 `479fd350986965103b23f983972a5523f8272b634a24a820df8556256a1a1fef`
+
 ## 7.6.5 · 30 December 2026
 
 **[SHINGRA-Android-7.6.5.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.5.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.5.apk.sha256) · Build 765
