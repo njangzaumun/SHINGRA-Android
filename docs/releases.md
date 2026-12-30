@@ -2,9 +2,51 @@
 
 # ဗားရှင်းမှတ်တမ်းနဲ့ ဖိုင်စစ်ဆေးနည်း · Releases
 
+## 7.6 · 30 December 2026
+
+**[SHINGRA-Android-7.6.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.apk.sha256) · [Update metadata](../downloads/latest.json) · [Screenshots](screenshots.md)
+
+**Android 8.0+** · Build 760 · 44,701,802 bytes · `com.dailyfreevpn.shingra.mobile` · ARM and x86, 32-bit and 64-bit
+
+အက်ပ်အမှတ်တံဆိပ်၊ လော့ဂ်အင်နဲ့ သတင်းစုံ စာမျက်နှာတွေကို ပြင်ထားပါတယ်။ ပို့စ်အသစ်ရေးတဲ့အခါ စာလုံးရေကို ကြည့်ပြီး ဘယ်သူတွေ ဖတ်နိုင်မလဲ ရွေးပါ။ နောက်အပ်ဒိတ်တွေကို အက်ပ်ထဲကနေ ဒေါင်းလုဒ်လုပ်ပြီး Android မှာ အတည်ပြုနိုင်ပါတယ်။
+
+- Open **New post** from the feed. Review the character count, audience, attachments and draft before selecting **Publish**.
+- Check for updates on launch, on the sign-in screen or in Settings. Choose **Update** or **Later**. The app verifies the APK before asking Android to install it.
+- 86 automated tests passed and Android lint reported no issues. An Android 14 emulator upgraded from 7.5 and opened the app at phone and tablet sizes. Physical phone calls and the next live update prompt still need device testing.
+
+### ဖိုင်စစ်ဆေးရန် · Verify the download
+
+ဖိုင်ရဲ့ SHA-256 နဲ့ လက်မှတ်ရဲ့ SHA-256 က သီးခြားတန်ဖိုးတွေပါ။ သက်ဆိုင်တဲ့ တန်ဖိုးနဲ့ တိုက်စစ်ပါ။ မတူရင် မထည့်သွင်းဘဲ [သီးသန့်ဆက်သွယ်ပါ](../SECURITY.md)။
+
+**APK SHA-256** · identifies the exact 7.6 file
+
+```text
+bfe91f6c6c5c6447e5be520fb7aa58e2f1285fe1e617e45cd90418b6ea1dd85e
+```
+
+**Signing certificate SHA-256** · identifies the signing certificate used by the mobile releases from 2.1 through 7.6
+
+```text
+3f0f4c1a089510b70f7d06feeb3637ebc0ff3e3c13f6d1c2e98c0e4bd3f18208
+```
+
+On Linux, save the APK and its `.sha256` file in the same folder. Run the following command in that folder. Look for **OK**.
+
+```sh
+sha256sum -c SHINGRA-Android-7.6.apk.sha256
+```
+
+With [Android SDK Build Tools](https://developer.android.com/tools/apksigner), check the signature and compare the signer certificate SHA-256 digest above with a trusted copy of the fingerprint.
+
+```sh
+apksigner verify --verbose --print-certs SHINGRA-Android-7.6.apk
+```
+
+A file checksum can detect a changed download. Installation approval is separate. If your phone asks for developer verification, see [device authorization](../SUPPORT.md#installation).
+
 ## 7.5 · 29 December 2026
 
-**[SHINGRA-Android-7.5.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.5.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.5.apk.sha256) · [Update metadata](../downloads/latest.json)
+**[SHINGRA-Android-7.5.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.5.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.5.apk.sha256)
 
 **စက်အမျိုးအစား ပိုများလာပါတယ်။** Intel 32-bit ပါ ထည့်ထားပြီး တည်နေရာစနစ် မပါတဲ့စက်မှာလည်း အက်ပ်ကို သုံးနိုင်ပါတယ်။ လက်ရှိအသုံးပြုသူတွေက APK ကို ဖွင့်ပြီး **Update** ကို ရွေးပါ။
 
@@ -34,48 +76,19 @@ On Android 14, a local test loaded the distributed APK's WebRTC library and veri
 
 Android 14 စမ်းသပ်စက်မှာ 7.5 APK ရဲ့ WebRTC စနစ်က နှစ်ဖက်လုံး အသံဒေတာ လက်ခံပြီး ဗီဒီယိုဖရိမ်တွေကို ဖတ်နိုင်ပါတယ်။ သီးခြားစမ်းသပ်အကောင့်တွေနဲ့ အသံ၊ ဗီဒီယို၊ အုပ်စုခေါ်ဆိုမှု၊ မိုက်နဲ့ ကင်မရာ ပိတ်ဖွင့်တာ၊ ခေါ်ဆိုမှု ပယ်ဖျက်တာတွေ စမ်းထားပါတယ်။ တိုက်ရိုက်ချိတ်ဆက်မှု၊ TURN နဲ့ ဆာဗာကတစ်ဆင့် ဆက်သွယ်မှုတွေကို စစ်ထားပါတယ်။ ဖုန်းအစစ်နှစ်လုံးရဲ့ အသံအရည်အသွေးနဲ့ နောက်ခံဖုန်းဝင်သံတွေကို ထပ်စစ်ဖို့ လိုပါတယ်။
 
-### ဖိုင်စစ်ဆေးရန် · Verify the download
-
-ဖိုင်ရဲ့ SHA-256 နဲ့ လက်မှတ်ရဲ့ SHA-256 က သီးခြားတန်ဖိုးတွေပါ။ သက်ဆိုင်တဲ့ တန်ဖိုးနဲ့ တိုက်စစ်ပါ။ မတူရင် မထည့်သွင်းဘဲ [သီးသန့်ဆက်သွယ်ပါ](../SECURITY.md)။
-
-**APK SHA-256** · identifies the exact 7.5 file
-
-```text
-f1adf33fbe53a634c73fd9e5b80d66739bb4c9eecf94b1ceef2748584313995b
-```
-
-**Signing certificate SHA-256** · identifies the signing certificate used by the mobile releases from 2.1 through 7.5
-
-```text
-3f0f4c1a089510b70f7d06feeb3637ebc0ff3e3c13f6d1c2e98c0e4bd3f18208
-```
-
-On Linux, save the APK and its `.sha256` file in the same folder. Run the following command in that folder. Look for **OK**.
-
-```sh
-sha256sum -c SHINGRA-Android-7.5.apk.sha256
-```
-
-With [Android SDK Build Tools](https://developer.android.com/tools/apksigner), check the signature and compare the signer certificate SHA-256 digest above with a trusted copy of the fingerprint.
-
-```sh
-apksigner verify --verbose --print-certs SHINGRA-Android-7.5.apk
-```
-
-A file checksum can detect a changed download. Installation approval is separate. If your phone asks for developer verification, see [device authorization](../SUPPORT.md#installation).
 
 ## ဗားရှင်းဟောင်းများ · Archive
 
-အသစ်ထည့်သွင်းဖို့ အပေါ်က 7.5 ကို ရွေးပါ။ အောက်ပါလင့်ခ်တွေက ယခင်ထုတ်ဝေခဲ့တဲ့ ဗားရှင်းတွေပါ။
+အသစ်ထည့်သွင်းဖို့ အပေါ်က 7.6 ကို ရွေးပါ။ အောက်ပါလင့်ခ်တွေက ယခင်ထုတ်ဝေခဲ့တဲ့ ဗားရှင်းတွေပါ။
 
-For new installations and calls, use **7.5** above. The older GitHub Releases entries cover legacy versions.
+For new installations and calls, use **7.6** above. The older GitHub Releases entries cover legacy versions.
 
 | Version | Availability | What to expect |
 | --- | --- | --- |
 | **Mobile 7.4** | [7.4 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.4.apk) · [Checksum](../downloads/SHINGRA-Android-7.4.apk.sha256) | One notification prompt and automatic background alerts after sign-in. |
 | **Mobile 7.3** | [7.3 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.3.apk) · [Checksum](../downloads/SHINGRA-Android-7.3.apk.sha256) | Background notifications and lock-screen call controls. |
 | **Mobile 7.2** | [7.2 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.2.apk) · [Checksum](../downloads/SHINGRA-Android-7.2.apk.sha256) | Full-screen foreground calls and a fix for the crash on Answer. |
-| **Mobile 7.1** | [7.1 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.1.apk) · [Checksum](../downloads/SHINGRA-Android-7.1.apk.sha256) | Update to 7.5 before placing or answering calls. |
+| **Mobile 7.1** | [7.1 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.1.apk) · [Checksum](../downloads/SHINGRA-Android-7.1.apk.sha256) | Update to 7.6 before placing or answering calls. |
 | **Mobile 7.0** | [7.0 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.0.apk) · [Checksum](../downloads/SHINGRA-Android-7.0.apk.sha256) | Native Android with optional private text and manual settings sync. |
 | **Mobile 6.1.1** | [6.1.1 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-6.1.1.apk) · [Checksum](../downloads/SHINGRA-Android-6.1.1.apk.sha256) | Use the current release for new account registration. |
 | **Mobile 6.1** | [6.1 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-6.1.apk) · [Checksum](../downloads/SHINGRA-Android-6.1.apk.sha256) | Sign-in methods, push status and Page management. |
@@ -84,7 +97,7 @@ For new installations and calls, use **7.5** above. The older GitHub Releases en
 | **Mobile 4.0** | [4.0 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-4.0.apk) · [Checksum](../downloads/SHINGRA-Android-4.0.apk.sha256) | Native direct calls and media tools. |
 | **Mobile 3.0.1** | [3.0.1 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-3.0.1.apk) · [Checksum](../downloads/SHINGRA-Android-3.0.1.apk.sha256) | Previous client with embedded browser features. |
 | **Mobile 3.0** | [3.0 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-3.0.apk) · [Checksum](../downloads/SHINGRA-Android-3.0.apk.sha256) | Feed, Reels, chat, profiles and publishing. |
-| **Mobile 2.2** | [2.2 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-2.2.apk) · [Checksum](../downloads/SHINGRA-Android-2.2.apk.sha256) | WebView client with native text mode. Use the 7.5 update. |
+| **Mobile 2.2** | [2.2 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-2.2.apk) · [Checksum](../downloads/SHINGRA-Android-2.2.apk.sha256) | WebView client with native text mode. Use the 7.6 update. |
 | **Mobile 2.1** | [2.1 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-2.1.apk) · [Checksum](../downloads/SHINGRA-Android-2.1.apk.sha256) | Same application ID and certificate as 2.2. |
 | **Native 2.0** | [2.0 APK](https://github.com/njangzaumun/SHINGRA-Android/releases/download/v2.0/SHINGRA-Native-2.0.apk) · [Details](https://github.com/njangzaumun/SHINGRA-Android/releases/tag/v2.0) | Android 8+ native Feed, Reels, Chats, Activity and Profile. Sign in again after upgrading. |
 | **1.1** | [Pre-release details](https://github.com/njangzaumun/SHINGRA-Android/releases/tag/v1.1) · [1.1 APK](https://github.com/njangzaumun/SHINGRA-Android/releases/download/v1.1/SHINGRA-Android.apk) | Android 8+ web client. The 74,643-byte download uses Android System WebView to load the site. |

@@ -1,6 +1,19 @@
 [SHINGRA](../README.md) · [မြန်မာလမ်းညွှန်](guide-my.md) · [English guide](guide-en.md)
 
-# SHINGRA 7.2 · မျက်နှာပြင်နမူနာများ
+# SHINGRA 7.6 · မျက်နှာပြင်နမူနာများ
+
+အကောင့်ဝင်ရန်၊ သတင်းစုံ၊ ပို့စ်အသစ်ရေးရန်နဲ့ ဆက်တင်တို့ကို အောက်မှာ ကြည့်နိုင်ပါတယ်။ နမူနာဒေတာတွေကိုသာ သုံးထားပါတယ်။
+
+<p align="center">
+  <a href="../screenshots/7.6/login.png"><img src="../screenshots/7.6/login.png" width="23%" alt="Sign in"></a>
+  <a href="../screenshots/7.6/my-feed.png"><img src="../screenshots/7.6/my-feed.png" width="23%" alt="သတင်းစုံ · Feed"></a>
+  <a href="../screenshots/7.6/compose.png"><img src="../screenshots/7.6/compose.png" width="23%" alt="ပို့စ်တင်ရန် · New post"></a>
+  <a href="../screenshots/7.6/my-settings.png"><img src="../screenshots/7.6/my-settings.png" width="23%" alt="ဆက်တင် · Settings"></a>
+</p>
+
+Sign-in screen from Android 14 and native screen previews with sample content. Tap a screenshot to enlarge it.
+
+## SHINGRA 7.2 · ယခင်ဗားရှင်း · Archive
 
 ပုံကို အကြီးကြည့်ဖို့ နှိပ်ပါ။ Tap any screenshot to see the full image. Sample content, language and layout can vary by device.
 

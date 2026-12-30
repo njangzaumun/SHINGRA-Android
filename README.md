@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/shingra.png" width="92" alt="SHINGRA">
+  <img src="assets/shingra.svg" width="92" alt="SHINGRA">
 </p>
 
 # SHINGRA for Android
@@ -8,24 +8,26 @@
 
 Share posts and Reels, chat with friends and take voice or video calls across Android and the [web app](https://sr.dailyfreevpn.com/).
 
-### [⬇ SHINGRA 7.5 APK ဒေါင်းလုဒ်လုပ်ရန် · Download for Android](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.5.apk)
+### [⬇ SHINGRA 7.6 APK ဒေါင်းလုဒ်လုပ်ရန် · Download for Android](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.apk)
 
-**Android 8.0+** · 44.71 MB · Native Android · Build 750 · [SHA-256](downloads/SHINGRA-Android-7.5.apk.sha256)
+**Android 8.0+** · 44.70 MB · Native Android · Build 760 · [SHA-256](downloads/SHINGRA-Android-7.6.apk.sha256)
 
 [မြန်မာလမ်းညွှန်](docs/guide-my.md) · [English guide](docs/guide-en.md) · [အခက်အခဲများနှင့် ဖြေရှင်းနည်းများ · Help](SUPPORT.md)
 
 ဖုန်းနဲ့ တက်ဘလက်အတွက် APK တစ်ဖိုင်တည်းမှာ ARM နဲ့ Intel 32-bit၊ 64-bit နှစ်မျိုးလုံး ပါပါတယ်။ တည်နေရာစနစ်မပါတဲ့စက်မှာလည်း သုံးနိုင်ပါတယ်။ ကွန်ပျူတာနဲ့ Chromebook မှာ [SHINGRA ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို ဖွင့်ပါ။ Browser မှာ **Install** ပါရင် တပ်ဆင်နိုင်ပါတယ်။
 
-7.5 adds 32-bit x86 alongside ARMv7, ARM64 and x86-64. Location hardware is optional. On desktop or Chromebook, open [SHINGRA on the web](https://sr.dailyfreevpn.com/) and use the browser’s Install option where available.
+The download includes 32-bit x86 alongside ARMv7, ARM64 and x86-64. Location hardware is optional. On desktop or Chromebook, open [SHINGRA on the web](https://sr.dailyfreevpn.com/) and use the browser’s Install option where available.
 
-> **7.5 အပ်ဒိတ်** — အဟောင်းကို မဖျက်ဘဲ APK ကိုဖွင့်ပြီး **Update → Open** နှိပ်ပါ။ ဖုန်းနဲ့ စာဝင်ဖို့ Settings ထဲမှာ သီးသန့်ဖွင့်စရာ မလိုတော့ပါ။
+> **7.6 အပ်ဒိတ်** · အဟောင်းကို မဖျက်ဘဲ APK ကိုဖွင့်ပြီး **Update → Open** နှိပ်ပါ။ နောက်ဗားရှင်းတွေကို အက်ပ်ဖွင့်ချိန်မှာ စစ်ပေးပါမယ်။ ကိုယ်တိုင်စစ်ဖို့ လော့ဂ်အင်စာမျက်နှာက ဒေါင်းလုဒ်ပုံ ဒါမှမဟုတ် **ဆက်တင် → ဗားရှင်းအသစ် စစ်မယ်** ကို နှိပ်ပါ။
 >
-> **Upgrading to 7.5?** Open the APK above, select **Update**, then open SHINGRA once. GitHub’s ZIP and older Releases entries are for archival use.
+> **Upgrading to 7.6?** Open the APK, select **Update** and open SHINGRA. For future updates, use the download icon on the sign-in screen or **Settings → Check for updates**. Android asks you to confirm installation.
+
+[Website download](https://dailyfreevpn.com/downloads/shingra/760/SHINGRA.apk) · [7.6 release notes](docs/releases.md) · [Screenshots with sample content](docs/screenshots.md)
 
 <p align="center">
-  <a href="screenshots/7.2/my-feed.png"><img src="screenshots/7.2/my-feed.png" width="30%" alt="SHINGRA feed in Burmese"></a>
-  <a href="screenshots/7.2/my-chat.png"><img src="screenshots/7.2/my-chat.png" width="30%" alt="Conversations in Burmese"></a>
-  <a href="screenshots/7.2/my-profile.png"><img src="screenshots/7.2/my-profile.png" width="30%" alt="Profile and posts"></a>
+  <a href="screenshots/7.6/my-feed.png"><img src="screenshots/7.6/my-feed.png" width="30%" alt="သတင်းစုံ · Feed"></a>
+  <a href="screenshots/7.6/compose.png"><img src="screenshots/7.6/compose.png" width="30%" alt="ပို့စ်တင်ရန် · New post"></a>
+  <a href="screenshots/7.6/my-settings.png"><img src="screenshots/7.6/my-settings.png" width="30%" alt="ဆက်တင် · Settings"></a>
 </p>
 
 ## စတင်အသုံးပြုရန် · Get started
@@ -47,6 +49,8 @@ Open the APK and choose **Install** or **Update**. Sign in with your existing SH
 **On first launch**, choose **Allow** if Android asks for notification permission. On Android 13+ the app asks once automatically. Android 8–12 have no runtime notification prompt. With permission and a signed-in account, SHINGRA connects background calls and messages automatically. Existing grants are reused.
 
 Choosing **Stop** or **Don’t allow** keeps alerts off. Microphone and camera access are requested separately when needed. If full-screen calls are unavailable, answer from the call notification. [Help with alerts](SUPPORT.md#calls)
+
+Call screens from 7.2 · ယခင်ဗားရှင်းမှ ခေါ်ဆိုမှုပုံများ
 
 <p align="center">
   <a href="screenshots/7.2/incoming-video.png"><img src="screenshots/7.2/incoming-video.png" width="36%" alt="Incoming video call with Answer and Decline"></a>
