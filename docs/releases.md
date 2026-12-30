@@ -2,6 +2,16 @@
 
 # ဗားရှင်းမှတ်တမ်းနဲ့ ဖိုင်စစ်ဆေးနည်း · Releases
 
+## 7.6.2 · 30 December 2026
+
+**[SHINGRA-Android-7.6.2.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.2.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.2.apk.sha256) · Build 762
+
+Feed နဲ့ Reels ဖွင့်ရင် အရင်မြင်ရမယ့် ပို့စ်တွေကို ဦးစားပေး တင်ပေးပါတယ်။ Chat ကို ခဏအတွင်း ပြန်ဝင်ရင် မကြာသေးခင်က စာရင်းကို ပြထားပြီး စာအသစ်တွေ ဆက်စစ်ပေးပါတယ်။ 7.6.1 ကို မဖျက်ဘဲ အပ်ဒိတ်တင်ပါ။
+
+Feed and Reels fetch smaller first pages. Returning to Chat shows a recent inbox while new messages load. Video playback gets priority over downloading the next clip. Install over 7.6.1 to keep local data.
+
+SHA-256 `0c43f1ca83cab2d1b33e8b1e878a1edbf49bb6762dc17070c1e82bd74c314887`
+
 ## 7.6.1 · 30 December 2026
 
 **[SHINGRA-Android-7.6.1.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.1.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.1.apk.sha256) · Build 761
