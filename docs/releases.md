@@ -2,6 +2,16 @@
 
 # ဗားရှင်းမှတ်တမ်းနဲ့ ဖိုင်စစ်ဆေးနည်း · Releases
 
+## 7.6.1 · 30 December 2026
+
+**[SHINGRA-Android-7.6.1.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.1.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.1.apk.sha256) · Build 761
+
+Reels ဖွင့်နေတုန်း Chat ကို ပြောင်းကြည့်နိုင်ပါပြီ။ လိုင်းနှေးချိန် Chat ကို အကြိမ်ကြိမ်နှိပ်လည်း ဒေတာထပ်မတောင်းတော့ပါ။ 7.6 ကို မဖျက်ဘဲ အပ်ဒိတ်တင်ပါ။
+
+Switch to Chat while Reels is loading. Repeated taps on the loading tab share the same request. A late response from the previous tab will not replace the current view. Install over 7.6 to keep local data.
+
+SHA-256 `7afc81153eb357c432f550935e609ab551ace6e30aad0d157a47de225cfad4c0`
+
 ## 7.6 · 30 December 2026
 
 **[SHINGRA-Android-7.6.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.apk.sha256) · [Update metadata](../downloads/latest.json) · [Screenshots](screenshots.md)

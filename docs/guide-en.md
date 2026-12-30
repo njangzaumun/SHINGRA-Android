@@ -1,18 +1,18 @@
 [Home](../README.md) · [မြန်မာ](guide-my.md) · [Troubleshooting](../SUPPORT.md)
 
-# Using SHINGRA 7.6 on Android
+# Using SHINGRA 7.6.1 on Android
 
-[Download the APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
+[Download the APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.1.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
 
 ## Install or update
 
-1. On an Android 8.0 or newer phone or tablet, download **SHINGRA-Android-7.6.apk**. Open the file from Downloads. [Check the file and signature](releases.md) if you are unsure about its origin.
+1. On an Android 8.0 or newer phone or tablet, download **SHINGRA-Android-7.6.1.apk**. Open the file from Downloads. [Check the file and signature](releases.md) if you are unsure about its origin.
 2. For a first installation, choose **Install → Open**. For original builds 2.1 through 7.5, choose **Update**. Keep the installed app and your local drafts. Versions 1.1 and 2.0 used a different package, so sign in again in the new app.
 
    **On first launch**, choose **Allow** if Android asks for notification permission. On Android 13+ the app asks once automatically. Android 8–12 have no runtime notification prompt. With permission and a signed-in account, SHINGRA connects background calls and messages automatically. Existing grants are reused.
 
 3. If the installer reports **App not verified**, follow [device authorization help](../SUPPORT.md#installation). The [web app](https://sr.dailyfreevpn.com/) is available while you wait.
-4. After installing 7.6, the app checks for updates when opened. You can also tap the download icon on the sign-in screen or **Settings → Check for updates**. Choose **Later** to keep using the app or **Update** to download. If Android asks, allow installation from SHINGRA, return to the app and confirm **Update**.
+4. After installing 7.6.1, the app checks for updates when opened. You can also tap the download icon on the sign-in screen or **Settings → Check for updates**. Choose **Later** to keep using the app or **Update** to download. If Android asks, allow installation from SHINGRA, return to the app and confirm **Update**.
 
 ## Sign in or link an account
 
