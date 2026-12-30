@@ -2,6 +2,20 @@
 
 # ဗားရှင်းမှတ်တမ်းနဲ့ ဖိုင်စစ်ဆေးနည်း · Releases
 
+## 7.6.5 · 30 December 2026
+
+**[SHINGRA-Android-7.6.5.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.5.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.5.apk.sha256) · Build 765
+
+7.6.4 သုံးနေသူတွေ အင်တာနက်ချိတ်ပြီး SHINGRA ကို ဖွင့်ရင် **ဗားရှင်းအသစ် ရပါပြီ** လို့ ပေါ်လာပါမယ်။ **အပ်ဒိတ်လုပ်မယ်** ကို နှိပ်ပြီး Android မှာ အတည်ပြုပါ။ အရင်ဗားရှင်းကို ဖျက်ဖို့ မလိုပါဘူး။
+
+အကောင့်ဝင်တဲ့နေရာနဲ့ Feed မှာ Logo ကို Shingra ရဲ့ ပထမဆုံးစာလုံးအဖြစ် သုံးထားပါတယ်။ ပို့စ်တင်ဖို့ Feed အပေါ်က **+** ကို နှိပ်ပါ။ ကိုယ့်ပရိုဖိုင်မှာ ပို့စ်၊ ဗီဒီယိုတိုနဲ့ သိမ်းထားတာတွေကို သီးခြားကြည့်နိုင်ပါပြီ။ ချတ်မီနူးကို ဖွင့်ဖို့ ညာဘက်အပေါ်က **⋯** ကို နှိပ်ပါ။
+
+Open SHINGRA 7.6.4 while online. Choose **Update** and confirm in Android, or choose **Later** to keep using the current version. Keep the existing app installed.
+
+The sign-in screen and Feed now use the logo as the first letter of Shingra. Tap **+** in Feed to create a post. Profile separates posts, Reels and saved items. Chats now shows recent contacts and has a **⋯** menu. This release also updates full-screen Reels, message bubbles and Settings.
+
+SHA-256 `d6b35fbe3d9cf64408d4729fcd2430f86e08ea0995674cd24de6957f02cb1614`
+
 ## 7.6.4 · 30 December 2026
 
 **[SHINGRA-Android-7.6.4.apk](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.4.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.4.apk.sha256) · Build 764

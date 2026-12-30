@@ -10,7 +10,7 @@
 
 SHINGRA ကို Google ရဲ့ ကန့်သတ်ဖြန့်ချိမှုနဲ့ ထုတ်ထားပါတယ်။ ဖိုင်ဒေါင်းလုဒ်ရပြီးရင်တောင် ဖုန်းအတွက် သီးသန့်အတည်ပြုချက် လိုနိုင်ပါတယ်။
 
-1. [မူရင်း 7.6.4 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.4.apk) ဟုတ်မဟုတ် စစ်ပါ။ မသေချာရင် ခဏရပ်ပြီး [ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို သုံးပါ။
+1. [မူရင်း 7.6.5 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.5.apk) ဟုတ်မဟုတ် စစ်ပါ။ မသေချာရင် ခဏရပ်ပြီး [ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို သုံးပါ။
 2. စက်အတည်ပြုဖို့ လိုနေရင် [SHINGRA အကူအညီ](mailto:support@dailyfreevpn.com) ကနေ ဖိတ်ကြားချက် သီးသန့်တောင်းပါ။ ဖိတ်ကြားချက်ကို ထည့်သွင်းမယ့် ဖုန်းပေါ်မှာ ဖွင့်ပြီး ပြထားတဲ့ developer ကိုစစ်ပါ။
 3. Google က စက်အတည်ပြုကုဒ် ထုတ်ပေးရင် ယုံကြည်ရတဲ့ အက်ပ်ပိုင်ရှင်နဲ့ပဲ သီးသန့်မျှဝေပါ။ အကောင့်ဝင် OTP နဲ့ စကားဝှက်ကို မပေးပါနဲ့။ ပိုင်ရှင်က စက်ကိုထည့်ပြီးကြောင်း အတည်ပြုပြီးမှ ထပ်စမ်းပါ။ ဖုန်းလုံခြုံရေးစနစ်တွေကို မပိတ်ပါနဲ့။
 
@@ -21,7 +21,7 @@ Under [Google’s limited distribution rules](https://support.google.com/android
 - If verification fails, stop the installation. Retry from **Settings → Check for updates** or download the signed APK from this repository. Keep the installed app and existing drafts.
 
 - နေရာလွတ်နဲ့ ဗားရှင်းကို အရင်စစ်ပါ။ စာကြမ်းတွေ ကူးမထားရသေးရင် app ကိုမဖျက်ပါနဲ့။ လက်မှတ်မကိုက်ကြောင်း ပြရင် ရပ်ပြီး အကူအညီတောင်းပါ။
-- Check free space and download the complete APK. Choose **Update** over the original 2.1–7.5 package. Versions 1.1 and 2.0 are separate apps. If the signing certificate conflicts, stop and [verify the download](docs/releases.md) before making changes.
+- Check free space and download the complete APK. Choose **Update** over the original 2.1–7.6.4 package. Versions 1.1 and 2.0 are separate apps. If the signing certificate conflicts, stop and [verify the download](docs/releases.md) before making changes.
 
 ## Account
 
@@ -48,9 +48,9 @@ Under [Google’s limited distribution rules](https://support.google.com/android
 Test with the app in the background and again with the screen locked. Check app-specific background data and battery restrictions if notifications are delayed. After **Force stop**, [open SHINGRA again](https://developer.android.com/about/versions/15/behavior-changes-all). Firebase registration alone cannot guarantee delivery on a particular network or device. [Android full-screen alerts](https://developer.android.com/develop/ui/views/notifications/time-sensitive) · [Firebase message processing](https://firebase.google.com/docs/cloud-messaging/android/message-priority)
 
 
-**ဖုန်းကိုင်လိုက်ရင် ပိတ်သွားပါသလား။** 7.1၊ 7.2 နဲ့ 7.3 သုံးနေတဲ့ Android စက်တွေကို [7.6.4 အပ်ဒိတ်](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.4.apk) အရင်တင်ပါ။ ဝဘ်ဘက်မှာ စာမျက်နှာကို ပြန်ဖွင့်ပါ။
+**ဖုန်းကိုင်လိုက်ရင် ပိတ်သွားပါသလား။** 7.1၊ 7.2 နဲ့ 7.3 သုံးနေတဲ့ Android စက်တွေကို [7.6.5 အပ်ဒိတ်](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.5.apk) အရင်တင်ပါ။ ဝဘ်ဘက်မှာ စာမျက်နှာကို ပြန်ဖွင့်ပါ။
 
-**App closes on Answer** — Update to 7.6.4 on each Android device. In 7.6.4, open **Settings → Support and data → App diagnostics** after a repeat failure. On Android 11+, check whether a recent exit reason is available. Share only the reason and approximate time, with personal details removed.
+**App closes on Answer** — Update to 7.6.5 on each Android device. In 7.6.5, open **Settings → Support and data → App diagnostics** after a repeat failure. On Android 11+, check whether a recent exit reason is available. Share only the reason and approximate time, with personal details removed.
 
 | အခြေအနေ · Symptom | ဖြေရှင်းနည်း · What to try |
 | --- | --- |
@@ -67,7 +67,7 @@ Test with the app in the background and again with the screen locked. Check app-
 
 ## Files
 
-**ဖိုင်ရှာမတွေ့ပါက** **Chat → ညာဘက်အပေါ်က ကိုယ်ပုံ → Transfers** မှာ အရင်စစ်ပါ။ Android 10 နဲ့အထက်မှာ **Downloads → SHINGRA** ထဲကိုလည်း ကြည့်ပါ။
+**ဖိုင်ရှာမတွေ့ပါက** **Chat → ⋯ → Transfers** မှာ အရင်စစ်ပါ။ Android 10 နဲ့အထက်မှာ **Downloads → SHINGRA** ထဲကိုလည်း ကြည့်ပါ။
 
 Transfers require a connection. Check storage and transfer status before signing out. Signing out cancels queued work. A scheduled message can be late if the device was offline or Android deferred background work.
 
