@@ -1,0 +1,28 @@
+name: Publish verified Android SHINGRA 7.6.3
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-763.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'njangzaumun/SHINGRA-Android' && github.event.before == 'cf8fb96eea87070346a834d7a605eca91573aa1d'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify signed packages before publishing
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --proto '=https' --max-time 180 --retry 3 -o "$RUNNER_TEMP/SHINGRA-Android-7.6.3.apk" "https://dailyfreevpn.com/downloads/shingra/763/SHINGRA.apk"
+          echo "9ee12e79048ea5c25239ecc34f8f2ff53be61754dbabac7f62fa0b8e81d8459c  $RUNNER_TEMP/SHINGRA-Android-7.6.3.apk" | sha256sum -c -
+          cp "$RUNNER_TEMP/SHINGRA-Android-7.6.3.apk" "downloads/SHINGRA-Android-7.6.3.apk"
+          (cd downloads && sha256sum "SHINGRA-Android-7.6.3.apk" > "SHINGRA-Android-7.6.3.apk.sha256")
+          git add -- "downloads/SHINGRA-Android-7.6.3.apk" "downloads/SHINGRA-Android-7.6.3.apk.sha256"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish signed SHINGRA 7.6.3 APK downloads and checksums"
+          git push origin HEAD:refs/heads/main
+
