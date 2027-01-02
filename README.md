@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk"><strong>ဒေါင်းလုဒ်လုပ်ရန် · Download APK</strong></a> ·
+  <a href="https://github.com/njangzaumun/SHINGRA/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk"><strong>ဒေါင်းလုဒ်လုပ်ရန် · Download APK</strong></a> ·
   <a href="https://sr.dailyfreevpn.com/">Web app</a> ·
   <a href="docs/guide-my.md">မြန်မာလမ်းညွှန်</a> ·
   <a href="docs/guide-en.md">English guide</a> ·

@@ -2,7 +2,7 @@
 
 # Using SHINGRA 7.6.6 on Android
 
-[Download the APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
+[Download the APK](https://github.com/njangzaumun/SHINGRA/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk) · [Open the web app](https://sr.dailyfreevpn.com/) · [View screenshots](screenshots.md)
 
 ## Install or update
 

@@ -10,7 +10,7 @@
 
 SHINGRA ကို Google ရဲ့ ကန့်သတ်ဖြန့်ချိမှုနဲ့ ထုတ်ထားပါတယ်။ ဖိုင်ဒေါင်းလုဒ်ရပြီးရင်တောင် ဖုန်းအတွက် သီးသန့်အတည်ပြုချက် လိုနိုင်ပါတယ်။
 
-1. [မူရင်း 7.6.6 APK](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk) ဟုတ်မဟုတ် စစ်ပါ။ မသေချာရင် ခဏရပ်ပြီး [ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို သုံးပါ။
+1. [မူရင်း 7.6.6 APK](https://github.com/njangzaumun/SHINGRA/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk) ဟုတ်မဟုတ် စစ်ပါ။ မသေချာရင် ခဏရပ်ပြီး [ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို သုံးပါ။
 2. စက်အတည်ပြုဖို့ လိုနေရင် [SHINGRA အကူအညီ](mailto:support@dailyfreevpn.com) ကနေ ဖိတ်ကြားချက် သီးသန့်တောင်းပါ။ ဖိတ်ကြားချက်ကို ထည့်သွင်းမယ့် ဖုန်းပေါ်မှာ ဖွင့်ပြီး ပြထားတဲ့ developer ကိုစစ်ပါ။
 3. Google က စက်အတည်ပြုကုဒ် ထုတ်ပေးရင် ယုံကြည်ရတဲ့ အက်ပ်ပိုင်ရှင်နဲ့ပဲ သီးသန့်မျှဝေပါ။ အကောင့်ဝင် OTP နဲ့ စကားဝှက်ကို မပေးပါနဲ့။ ပိုင်ရှင်က စက်ကိုထည့်ပြီးကြောင်း အတည်ပြုပြီးမှ ထပ်စမ်းပါ။ ဖုန်းလုံခြုံရေးစနစ်တွေကို မပိတ်ပါနဲ့။
 
@@ -48,7 +48,7 @@ Under [Google’s limited distribution rules](https://support.google.com/android
 Test with the app in the background and again with the screen locked. Check app-specific background data and battery restrictions if notifications are delayed. After **Force stop**, [open SHINGRA again](https://developer.android.com/about/versions/15/behavior-changes-all). Firebase registration alone cannot guarantee delivery on a particular network or device. [Android full-screen alerts](https://developer.android.com/develop/ui/views/notifications/time-sensitive) · [Firebase message processing](https://firebase.google.com/docs/cloud-messaging/android/message-priority)
 
 
-**ဖုန်းကိုင်လိုက်ရင် ပိတ်သွားပါသလား။** 7.1၊ 7.2 နဲ့ 7.3 သုံးနေတဲ့ Android စက်တွေကို [7.6.6 အပ်ဒိတ်](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk) အရင်တင်ပါ။ ဝဘ်ဘက်မှာ စာမျက်နှာကို ပြန်ဖွင့်ပါ။
+**ဖုန်းကိုင်လိုက်ရင် ပိတ်သွားပါသလား။** 7.1၊ 7.2 နဲ့ 7.3 သုံးနေတဲ့ Android စက်တွေကို [7.6.6 အပ်ဒိတ်](https://github.com/njangzaumun/SHINGRA/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk) အရင်တင်ပါ။ ဝဘ်ဘက်မှာ စာမျက်နှာကို ပြန်ဖွင့်ပါ။
 
 **App closes on Answer** — Update to 7.6.6 on each Android device. In 7.6.6, open **Settings → Support and data → App diagnostics** after a repeat failure. On Android 11+, check whether a recent exit reason is available. Share only the reason and approximate time, with personal details removed.
 
@@ -73,7 +73,7 @@ Transfers require a connection. Check storage and transfer status before signing
 
 ## Contact
 
-- **အများမြင်နိုင်တဲ့ အမှားအစီရင်ခံစာ · Public bug** — [Open a bug report](https://github.com/njangzaumun/SHINGRA-Android/issues/new?template=bug_report.yml). Include app version, phone model, Android version, steps and what happened. For calls, include direction, voice or video, and whether the app was open, in the background or locked.
+- **အများမြင်နိုင်တဲ့ အမှားအစီရင်ခံစာ · Public bug** — [Open a bug report](https://github.com/njangzaumun/SHINGRA/issues/new?template=bug_report.yml). Include app version, phone model, Android version, steps and what happened. For calls, include direction, voice or video, and whether the app was open, in the background or locked.
 - **အကောင့်နဲ့ လုံခြုံရေးအတွက် သီးသန့် · Private support** — [support@dailyfreevpn.com](mailto:support@dailyfreevpn.com) · [Security reporting](SECURITY.md) · [Rights and reporting](https://sr.dailyfreevpn.com/rights).
 
 GitHub Issues ကို လူတိုင်းမြင်နိုင်ပါတယ်။ စကားဝှက်၊ OTP၊ အီးမေးလ်၊ ဖုန်းနံပါတ်၊ စက်အတည်ပြုကုဒ်နဲ့ စကားဝိုင်းဓာတ်ပုံတွေ မတင်ပါနဲ့။ Keep credentials, personal information, authorization links, private conversations and raw logs out of public issues.

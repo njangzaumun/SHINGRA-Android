@@ -2,7 +2,7 @@
 
 # SHINGRA 7.6.6 အသုံးပြုနည်း
 
-[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk) · [ဝဘ်ကနေ ဝင်ရန်](https://sr.dailyfreevpn.com/) · [မျက်နှာပြင်နမူနာများ](screenshots.md)
+[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://github.com/njangzaumun/SHINGRA/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk) · [ဝဘ်ကနေ ဝင်ရန်](https://sr.dailyfreevpn.com/) · [မျက်နှာပြင်နမူနာများ](screenshots.md)
 
 ## ၁။ အသစ်ထည့်သွင်းခြင်းနဲ့ အပ်ဒိတ်လုပ်ခြင်း
 
