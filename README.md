@@ -2,11 +2,11 @@
   <img src="assets/shingra.svg" width="88" alt="SHINGRA">
 </p>
 
-<h1 align="center">SHINGRA for Android</h1>
+<h1 align="center">SHINGRA</h1>
 
 <p align="center">
   သူငယ်ချင်းတွေနဲ့ စာပြောပါ။ အသံနဲ့ ဗီဒီယိုခေါ်ပါ။ ပို့စ်နဲ့ Reels တွေ မျှဝေပါ။<br>
-  Chat with friends, make voice and video calls, and share posts and Reels from your phone or tablet.
+  Chat with friends, make voice and video calls, and share posts and Reels.
 </p>
 
 <p align="center">
