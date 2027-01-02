@@ -1,18 +1,23 @@
 <p align="center">
-  <img src="assets/shingra.svg" width="92" alt="SHINGRA">
+  <img src="assets/shingra.svg" width="88" alt="SHINGRA">
 </p>
 
-# SHINGRA for Android
+<h1 align="center">SHINGRA for Android</h1>
 
-သူငယ်ချင်းတွေနဲ့ စာပြောဖို့၊ အသံနဲ့ ဗီဒီယိုခေါ်ဖို့၊ ပို့စ်နဲ့ Reels တွေ မျှဝေဖို့ SHINGRA ကို Android ဖုန်းနဲ့ တက်ဘလက်မှာ သုံးနိုင်ပါတယ်။
+<p align="center">
+  သူငယ်ချင်းတွေနဲ့ စာပြောပါ။ အသံနဲ့ ဗီဒီယိုခေါ်ပါ။ ပို့စ်နဲ့ Reels တွေ မျှဝေပါ။<br>
+  Chat with friends, make voice and video calls, and share posts and Reels from your phone or tablet.
+</p>
 
-Share posts and Reels, chat with friends and take voice or video calls across Android and the [web app](https://sr.dailyfreevpn.com/).
+<p align="center">
+  <a href="https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk"><strong>ဒေါင်းလုဒ်လုပ်ရန် · Download APK</strong></a> ·
+  <a href="https://sr.dailyfreevpn.com/">Web app</a> ·
+  <a href="docs/guide-my.md">မြန်မာလမ်းညွှန်</a> ·
+  <a href="docs/guide-en.md">English guide</a> ·
+  <a href="SUPPORT.md">Help</a>
+</p>
 
-### [⬇ SHINGRA 7.6.6 APK ဒေါင်းလုဒ်လုပ်ရန် · Download for Android](https://github.com/njangzaumun/SHINGRA-Android/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk)
-
-**Android 8.0+** · 44.73 MB · Native Android · Build 766 · [SHA-256](downloads/SHINGRA-Android-7.6.6.apk.sha256)
-
-[မြန်မာလမ်းညွှန်](docs/guide-my.md) · [English guide](docs/guide-en.md) · [အခက်အခဲများနှင့် ဖြေရှင်းနည်းများ · Help](SUPPORT.md)
+**SHINGRA 7.6.6** · Android 8.0+ · Build 766 · 44.73 MB · [SHA-256](downloads/SHINGRA-Android-7.6.6.apk.sha256)
 
 ဖုန်းနဲ့ တက်ဘလက်အတွက် APK တစ်ဖိုင်တည်းမှာ ARM နဲ့ Intel 32-bit၊ 64-bit နှစ်မျိုးလုံး ပါပါတယ်။ တည်နေရာစနစ်မပါတဲ့စက်မှာလည်း သုံးနိုင်ပါတယ်။ ကွန်ပျူတာနဲ့ Chromebook မှာ [SHINGRA ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို ဖွင့်ပါ။ Browser မှာ **Install** ပါရင် တပ်ဆင်နိုင်ပါတယ်။
 
