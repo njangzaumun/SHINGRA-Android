@@ -2,6 +2,24 @@
 
 # ဗားရှင်းမှတ်တမ်းနဲ့ ဖိုင်စစ်ဆေးနည်း · Releases
 
+## 7.7.0 · 2 January 2027
+
+**[SHINGRA-Android-7.7.0.apk](https://github.com/njangzaumun/SHINGRA/raw/refs/heads/main/downloads/SHINGRA-Android-7.7.0.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.7.0.apk.sha256) · Build 770
+
+မူရင်း SHINGRA 7.6.x သုံးနေပါက အင်တာနက်ချိတ်ပြီး အက်ပ်ကို ပြန်ဖွင့်ပါ။ **အပ်ဒိတ်လုပ်မယ်** ကိုနှိပ်ပြီး Android မှာ အတည်ပြုပါ။ အရင်အက်ပ်ကို မဖျက်ပါနဲ့။
+
+**7.7.0 မှာ အသစ်ပါလာတာတွေ**
+
+ဆက်တင်မှာ အဓိကအရောင် ၄ မျိုးထဲက ရွေးနိုင်ပါပြီ။ ပို့စ်အရှည်တွေကို **ဆက်ဖတ်ရန်** နှိပ်ပြီး ဖတ်နိုင်ပါတယ်။ ဓာတ်ပုံပေါ်မှာ နှစ်ချက်နှိပ်ပြီးဖြစ်စေ၊ လက်နှစ်ချောင်းနဲ့ဖြစ်စေ ချဲ့ကြည့်နိုင်ပါတယ်။ ဖုန်းနံပါတ်မှာ မြန်မာဂဏန်းတွေလည်း သုံးနိုင်ပါတယ်။
+
+Open SHINGRA 7.6.x while online. Choose **Update** and confirm in Android. If the prompt is missing, open **Settings → Check for updates** or use the [direct APK](https://dailyfreevpn.com/downloads/shingra/770/SHINGRA.apk). Keep the original installation.
+
+**New in 7.7.0**
+
+Choose one of four accent colors in Settings. Tap **Read more** to expand a long post in the feed. Double-tap or pinch a photo to zoom. The phone sign-in field also accepts Burmese digits.
+
+SHA-256 `500663d025dc287b41699f45daa9caab268c98155b88a1bfe0fc9ecfd6db7e77`
+
 ## 7.6.6 · 30 December 2026
 
 **[SHINGRA-Android-7.6.6.apk](https://github.com/njangzaumun/SHINGRA/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk)** · [SHA-256 file](../downloads/SHINGRA-Android-7.6.6.apk.sha256) · Build 766

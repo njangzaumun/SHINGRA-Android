@@ -10,28 +10,32 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/njangzaumun/SHINGRA/raw/refs/heads/main/downloads/SHINGRA-Android-7.6.6.apk"><strong>ဒေါင်းလုဒ်လုပ်ရန် · Download APK</strong></a> ·
+  <a href="https://github.com/njangzaumun/SHINGRA/raw/refs/heads/main/downloads/SHINGRA-Android-7.7.0.apk"><strong>ဒေါင်းလုဒ်လုပ်ရန် · Download APK</strong></a> ·
   <a href="https://sr.dailyfreevpn.com/">Web app</a> ·
   <a href="docs/guide-my.md">မြန်မာလမ်းညွှန်</a> ·
   <a href="docs/guide-en.md">English guide</a> ·
   <a href="SUPPORT.md">Help</a>
 </p>
 
-**SHINGRA 7.6.6** · Android 8.0+ · Build 766 · 44.73 MB · [SHA-256](downloads/SHINGRA-Android-7.6.6.apk.sha256)
+**SHINGRA 7.7.0** · Android 8.0+ · Build 770 · 45.13 MB · [SHA-256](downloads/SHINGRA-Android-7.7.0.apk.sha256)
 
 ဖုန်းနဲ့ တက်ဘလက်အတွက် APK တစ်ဖိုင်တည်းမှာ ARM နဲ့ Intel 32-bit၊ 64-bit နှစ်မျိုးလုံး ပါပါတယ်။ တည်နေရာစနစ်မပါတဲ့စက်မှာလည်း သုံးနိုင်ပါတယ်။ ကွန်ပျူတာနဲ့ Chromebook မှာ [SHINGRA ဝဘ်အက်ပ်](https://sr.dailyfreevpn.com/) ကို ဖွင့်ပါ။ Browser မှာ **Install** ပါရင် တပ်ဆင်နိုင်ပါတယ်။
 
 The download includes 32-bit x86 alongside ARMv7, ARM64 and x86-64. Location hardware is optional. On desktop or Chromebook, open [SHINGRA on the web](https://sr.dailyfreevpn.com/) and use the browser’s Install option where available.
 
-> **7.6.6 အပ်ဒိတ်** · 7.6.5 သုံးနေရင် အင်တာနက်ချိတ်ပြီး SHINGRA ကို ဖွင့်ပါ။ **ဗားရှင်းအသစ် ရပါပြီ** လို့ပေါ်လာရင် **အပ်ဒိတ်လုပ်မယ်** ကိုနှိပ်ပြီး Android မှာ အတည်ပြုပါ။ အဟောင်းကို အရင်မဖျက်ပါနဲ့။ ကိုယ်တိုင်စစ်ဖို့ အကောင့်ဝင်တဲ့စာမျက်နှာက ဒေါင်းလုဒ်ပုံ ဒါမှမဟုတ် **ဆက်တင် → ဗားရှင်းအသစ် စစ်မယ်** ကိုနှိပ်ပါ။
+> **7.7.0 အပ်ဒိတ်** · 7.6.6 သုံးနေရင် အင်တာနက်ချိတ်ပြီး SHINGRA ကို ဖွင့်ပါ။ **ဗားရှင်းအသစ် ရပါပြီ** လို့ပေါ်လာရင် **အပ်ဒိတ်လုပ်မယ်** ကိုနှိပ်ပြီး Android မှာ အတည်ပြုပါ။ အဟောင်းကို အရင်မဖျက်ပါနဲ့။ ကိုယ်တိုင်စစ်ဖို့ အကောင့်ဝင်တဲ့စာမျက်နှာက ဒေါင်းလုဒ်ပုံ ဒါမှမဟုတ် **ဆက်တင် → ဗားရှင်းအသစ် စစ်မယ်** ကိုနှိပ်ပါ။
 >
-> **Updating from 7.6.5?** Open SHINGRA while online, select **Update** and confirm installation in Android. Keep the old app installed. To check manually, tap the download icon on the sign-in screen or open **Settings → Check for updates**.
+> **Updating from 7.6.6?** Open SHINGRA while online, select **Update** and confirm installation in Android. Keep the old app installed. To check manually, tap the download icon on the sign-in screen or open **Settings → Check for updates**.
 
-Feed မှာ **အားလုံး၊ သူငယ်ချင်းများ၊ သင့်အတွက်** အစီအစဉ်နဲ့ ရွေးနိုင်ပါပြီ။ မှတ်ချက်ရေးခွင့်ရှိတဲ့ ပို့စ်အောက်မှာ ကိုယ့်ပရိုဖိုင်ပုံဘေးက စာရေးကွက်ကိုနှိပ်ပြီး စာရိုက်ပါ။ အီမိုဂျီ ထည့်လို့ရပါတယ်။ ပို့ဖို့ မြှားပုံကို နှိပ်ပါ။ မှတ်ချက်တစ်ခုကို စာပြန်ဖို့ **ပြန်ဖြေမယ်** ကို နှိပ်ပါ။
+**7.7.0 မှာ အသစ်ပါလာတာတွေ**
 
-Feed opens with **All**, **Friends** and **For you**. Where comments are allowed, tap the field beside your photo under a post. Type a comment or choose an emoji, then tap the send arrow. Open the comments and tap **Reply** to respond to someone. Check the name above the field or tap × to cancel the reply.
+ဆက်တင်မှာ အဓိကအရောင် ၄ မျိုးထဲက ရွေးနိုင်ပါပြီ။ ပို့စ်အရှည်တွေကို **ဆက်ဖတ်ရန်** နှိပ်ပြီး ဖတ်နိုင်ပါတယ်။ ဓာတ်ပုံပေါ်မှာ နှစ်ချက်နှိပ်ပြီးဖြစ်စေ၊ လက်နှစ်ချောင်းနဲ့ဖြစ်စေ ချဲ့ကြည့်နိုင်ပါတယ်။ ဖုန်းနံပါတ်မှာ မြန်မာဂဏန်းတွေလည်း သုံးနိုင်ပါတယ်။
 
-[Website download](https://dailyfreevpn.com/downloads/shingra/766/SHINGRA.apk) · [7.6.6 release notes](docs/releases.md) · [7.6 screenshots with sample content](docs/screenshots.md)
+**New in 7.7.0**
+
+Choose one of four accent colors in Settings. Tap **Read more** to expand a long post in the feed. Double-tap or pinch a photo to zoom. The phone sign-in field also accepts Burmese digits.
+
+[Website download](https://dailyfreevpn.com/downloads/shingra/770/SHINGRA.apk) · [7.7.0 release notes](docs/releases.md) · [7.6 screenshots with sample content](docs/screenshots.md)
 
 <p align="center">
   <a href="screenshots/7.6/my-feed.png"><img src="screenshots/7.6/my-feed.png" width="30%" alt="သတင်းစုံ · Feed"></a>
